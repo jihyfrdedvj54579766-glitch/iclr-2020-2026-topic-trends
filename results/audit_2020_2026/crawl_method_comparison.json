@@ -1,0 +1,87 @@
+{
+  "method_A": {
+    "name": "qhjqhj00 匿名法",
+    "auth": "无（匿名）",
+    "source": "fetch_iclr.py",
+    "v1_invitation": "ICLR.cc/{y}/Conference/-/Blind_Submission（仅盲审正常投稿）",
+    "v2_invitation": "ICLR.cc/{y}/Conference/-/Submission（含全部）",
+    "coverage": "2020-2023 缺撤回/退稿；2024-2026 完整"
+  },
+  "method_B": {
+    "name": "本项目登录法",
+    "auth": "OpenReview 邮箱 + 密码（OpenReviewClient / Client）",
+    "source": "src/get_papers.py, scripts/00i_validate_2021_2023.py",
+    "invitations": [
+      "Blind_Submission",
+      "Withdrawn_Submission",
+      "Desk_Rejected_Submission"
+    ],
+    "coverage": "2021-2023 全量（含撤回/退稿）；已验证含 withdraw/desk_reject"
+  },
+  "comparison_table": [
+    {
+      "year": 2020,
+      "method_A_anonymous_dump": 2213,
+      "method_B_login_all": null,
+      "B_withdraw": null,
+      "B_desk_reject": null,
+      "B_blind": null,
+      "gap_A_minus_B": null
+    },
+    {
+      "year": 2021,
+      "method_A_anonymous_dump": 2594,
+      "method_B_login_all": 3015,
+      "B_withdraw": 403,
+      "B_desk_reject": 18,
+      "B_blind": 2594,
+      "gap_A_minus_B": -421
+    },
+    {
+      "year": 2022,
+      "method_A_anonymous_dump": 2617,
+      "method_B_login_all": 3423,
+      "B_withdraw": 784,
+      "B_desk_reject": 27,
+      "B_blind": 2617,
+      "gap_A_minus_B": -806
+    },
+    {
+      "year": 2023,
+      "method_A_anonymous_dump": 3792,
+      "method_B_login_all": 4971,
+      "B_withdraw": 1147,
+      "B_desk_reject": 32,
+      "B_blind": 3792,
+      "gap_A_minus_B": -1179
+    },
+    {
+      "year": 2024,
+      "method_A_anonymous_dump": 7404,
+      "method_B_login_all": null,
+      "B_withdraw": null,
+      "B_desk_reject": null,
+      "B_blind": null,
+      "gap_A_minus_B": null
+    },
+    {
+      "year": 2025,
+      "method_A_anonymous_dump": 11672,
+      "method_B_login_all": null,
+      "B_withdraw": null,
+      "B_desk_reject": null,
+      "B_blind": null,
+      "gap_A_minus_B": null
+    },
+    {
+      "year": 2026,
+      "method_A_anonymous_dump": 19814,
+      "method_B_login_all": null,
+      "B_withdraw": null,
+      "B_desk_reject": null,
+      "B_blind": null,
+      "gap_A_minus_B": null
+    }
+  ],
+  "verdict": "登录法在 v1 时代更完备（能取到撤回/退稿）；但差异根因是查询的邀请不同，而非登录本身带来额外权限（评审数据本就是公开的）。"
+}

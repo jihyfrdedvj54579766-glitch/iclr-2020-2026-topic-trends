@@ -1,0 +1,240 @@
+[
+  {
+    "year": 2020,
+    "total": 2213,
+    "unified_total": 2213,
+    "accepted": 0,
+    "rejected": 0,
+    "withdrawn": 0,
+    "desk_reject": 0,
+    "unknown": 2213,
+    "has_venue_field": 0,
+    "inv_tags": {
+      "Blind": 2213
+    },
+    "venue_raw_top": [
+      [
+        "None",
+        2213
+      ]
+    ]
+  },
+  {
+    "year": 2021,
+    "total": 2594,
+    "unified_total": 2594,
+    "accepted": 859,
+    "rejected": 0,
+    "withdrawn": 0,
+    "desk_reject": 0,
+    "unknown": 1735,
+    "has_venue_field": 859,
+    "inv_tags": {
+      "Blind": 2594
+    },
+    "venue_raw_top": [
+      [
+        "None",
+        1735
+      ],
+      [
+        "ICLR 2021 Poster",
+        692
+      ],
+      [
+        "ICLR 2021 Spotlight",
+        114
+      ],
+      [
+        "ICLR 2021 Oral",
+        53
+      ]
+    ]
+  },
+  {
+    "year": 2022,
+    "total": 2617,
+    "unified_total": 2617,
+    "accepted": 1094,
+    "rejected": 1523,
+    "withdrawn": 0,
+    "desk_reject": 0,
+    "unknown": 0,
+    "has_venue_field": 2617,
+    "inv_tags": {
+      "Blind": 2617
+    },
+    "venue_raw_top": [
+      [
+        "ICLR 2022 Submitted",
+        1523
+      ],
+      [
+        "ICLR 2022 Poster",
+        864
+      ],
+      [
+        "ICLR 2022 Spotlight",
+        175
+      ],
+      [
+        "ICLR 2022 Oral",
+        55
+      ]
+    ]
+  },
+  {
+    "year": 2023,
+    "total": 3792,
+    "unified_total": 3792,
+    "accepted": 1573,
+    "rejected": 2219,
+    "withdrawn": 0,
+    "desk_reject": 0,
+    "unknown": 0,
+    "has_venue_field": 3792,
+    "inv_tags": {
+      "Blind": 3792
+    },
+    "venue_raw_top": [
+      [
+        "Submitted to ICLR 2023",
+        2219
+      ],
+      [
+        "ICLR 2023 poster",
+        1202
+      ],
+      [
+        "ICLR 2023 notable top 25%",
+        281
+      ],
+      [
+        "ICLR 2023 notable top 5%",
+        90
+      ]
+    ]
+  },
+  {
+    "year": 2024,
+    "total": 7404,
+    "unified_total": 7404,
+    "accepted": 2260,
+    "rejected": 3431,
+    "withdrawn": 1660,
+    "desk_reject": 53,
+    "unknown": 0,
+    "has_venue_field": 7404,
+    "inv_tags": {
+      "Withdrawn": 1660,
+      "Submission": 7404,
+      "Desk_Rejected": 54
+    },
+    "venue_raw_top": [
+      [
+        "Submitted to ICLR 2024",
+        3431
+      ],
+      [
+        "ICLR 2024 poster",
+        1807
+      ],
+      [
+        "ICLR 2024 Conference Withdrawn Submission",
+        1660
+      ],
+      [
+        "ICLR 2024 spotlight",
+        367
+      ],
+      [
+        "ICLR 2024 oral",
+        86
+      ],
+      [
+        "ICLR 2024 Conference Desk Rejected Submission",
+        53
+      ]
+    ]
+  },
+  {
+    "year": 2025,
+    "total": 11672,
+    "unified_total": 11672,
+    "accepted": 3703,
+    "rejected": 4911,
+    "withdrawn": 2988,
+    "desk_reject": 70,
+    "unknown": 0,
+    "has_venue_field": 11672,
+    "inv_tags": {
+      "Submission": 11672,
+      "Withdrawn": 2995,
+      "Desk_Rejected": 78
+    },
+    "venue_raw_top": [
+      [
+        "Submitted to ICLR 2025",
+        4911
+      ],
+      [
+        "ICLR 2025 Poster",
+        3110
+      ],
+      [
+        "ICLR 2025 Conference Withdrawn Submission",
+        2988
+      ],
+      [
+        "ICLR 2025 Spotlight",
+        380
+      ],
+      [
+        "ICLR 2025 Oral",
+        213
+      ],
+      [
+        "ICLR 2025 Conference Desk Rejected Submission",
+        70
+      ]
+    ]
+  },
+  {
+    "year": 2026,
+    "total": 19814,
+    "unified_total": 19814,
+    "accepted": 5352,
+    "rejected": 8376,
+    "withdrawn": 5178,
+    "desk_reject": 908,
+    "unknown": 0,
+    "has_venue_field": 19814,
+    "inv_tags": {
+      "Submission": 19814,
+      "Withdrawn": 5184,
+      "Desk_Rejected": 942
+    },
+    "venue_raw_top": [
+      [
+        "Submitted to ICLR 2026",
+        8376
+      ],
+      [
+        "ICLR 2026 Conference Withdrawn Submission",
+        5178
+      ],
+      [
+        "ICLR 2026 Poster",
+        5128
+      ],
+      [
+        "ICLR 2026 Conference Desk Rejected Submission",
+        908
+      ],
+      [
+        "ICLR 2026 Oral",
+        224
+      ]
+    ]
+  }
+]

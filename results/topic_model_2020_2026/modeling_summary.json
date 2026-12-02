@@ -1,0 +1,19 @@
+{
+  "generated_at": "2026-12-01 21:02:38",
+  "backend": "specter2",
+  "papers_modeled": 50106,
+  "n_topics": 251,
+  "n_outlier": 15849,
+  "outlier_rate": 0.3163,
+  "min_topic_size": 40,
+  "n_neighbors": 15,
+  "n_components": 5,
+  "papers_assigned": 34257,
+  "assignment_sum_check": 50106,
+  "notes": [
+    "聚类仅使用标题+摘要文本，未使用评分与决定，避免标签泄漏。",
+    "跨年统一建模得到全局 Topic ID，可比较年度分布。",
+    "Outlier 为 Topic -1，不当作主题。",
+    "缺失评分未填 0；Unknown Decision 不计入录用率分母。"
+  ]
+}

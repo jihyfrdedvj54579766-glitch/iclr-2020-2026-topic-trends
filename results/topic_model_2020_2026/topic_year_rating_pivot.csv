@@ -1,0 +1,252 @@
+﻿topic,topic_name,2020,2021,2022,2023,2024,2025,2026
+0,0_graph_gnns_node_graphs,4.7005,5.339,5.3736,5.3421,4.8812,5.0756,4.8098
+1,1_manipulation_robot_robotic_embodied,4.303,5.837,5.9266,5.992,5.4059,5.2611,5.0614
+2,2_adversarial_attacks_adversarial training_adversarial examples,4.4524,5.3025,5.2855,5.3663,4.9793,4.8092,4.673
+3,3_speech_audio_music_acoustic,4.6467,5.875,5.6882,5.6969,5.2746,5.0086,4.8675
+4,4_kv_cache_kv cache_longcontext,4.4804,5.5657,5.6523,5.5167,5.6123,5.3562,4.9411
+5,5_safety_jailbreak_attacks_attack,5.6667,5.0417,5.0167,5.4352,5.1395,5.1903,4.8467
+6,6_preference_reward_preferences_alignment,4.8333,6.4666,5.5,5.55,5.7934,5.3941,5.0156
+7,7_diffusion_diffusion models_sampling_denoising,4.0,6.6833,6.2755,5.9797,5.4549,5.4056,5.05
+8,8_policy_offline_rl_reinforcement learning,4.6587,5.5682,5.4882,5.3589,5.0571,5.2118,4.9971
+9,9_federated_federated learning_fl_clients,3.5,5.3254,4.9803,5.2475,4.9225,4.515,4.7098
+10,10_continual learning_continual_forgetting_cl,4.0529,5.6544,5.5588,5.4717,4.6325,4.8517,4.767
+11,11_agents_gui_agent_tool,4.0,5.5,5.0,4.9167,5.6784,5.4883,4.9653
+12,12_code generation_software_program_programming,5.0333,5.5236,5.0,5.8079,5.3821,4.9095,4.4804
+13,13_pdes_pde_equations_operator,5.2121,5.6424,5.1754,5.485,4.9954,4.956,4.6854
+14,14_brain_eeg_fmri_decoding,,5.6271,5.3574,5.4691,5.2508,4.9151,4.6756
+15,15_texttoimage_generation_image_t2i,,5.7,5.0833,5.7593,4.9356,5.3045,5.0464
+16,16_combinatorial optimization_combinatorial_problems_solvers,4.4103,5.5917,5.598,5.6121,4.6956,5.1008,4.9794
+17,17_relu_networks_relu networks_neural networks,4.969,5.7711,5.8297,6.15,5.3253,5.2806,5.3844
+18,18_restoration_superresolution_image_sr,2.6667,4.3333,5.2567,6.2679,5.2577,5.1592,4.9168
+19,19_time series_series_forecasting_series forecasting,6.6667,5.6667,5.4048,5.1222,5.1514,4.784,4.7581
+20,20_explanations_explanation_attribution_saliency,4.2794,5.6117,5.2488,5.0838,4.8931,5.1114,4.604
+21,21_reasoning_visual_multimodal_mllms,4.5,5.5278,6.0,6.6667,5.4111,5.3268,5.0037
+22,22_video_video understanding_videos_temporal,6.0,6.3333,,4.5,5.1053,5.3671,5.041
+23,23_visual_mllms_multimodal_tokens,6.0,,6.4583,5.9792,5.4619,5.3192,5.1067
+24,24_recommendation_recommender_item_user,3.9514,4.5774,4.6771,5.5899,4.8208,4.7312,4.8551
+25,25_video_video generation_videos_generation,4.5,5.8125,7.25,5.1,5.301,5.2799,5.2153
+26,26_bandits_regret_bandit_contextual,3.9524,5.3476,5.791,5.5208,5.25,5.4771,5.1732
+27,27_contrastive_selfsupervised_contrastive learning_selfsupervised learning,4.1333,5.5848,5.9086,5.74,5.1571,5.0476,5.2
+28,28_clip_prompt_zeroshot_visionlanguage,3.75,5.2333,5.06,5.4667,5.1566,5.0659,5.0578
+29,29_convergence_stochastic_gradient_nonconvex,4.891,5.4931,5.7,5.5414,5.4989,5.332,4.9307
+30,30_spiking_snns_spiking neural_snn,3.9352,5.3125,5.5515,4.9353,5.1628,5.1352,4.7621
+31,31_rlvr_grpo_reasoning_policy,,,,,5.4444,5.3071,5.004
+32,32_treatment_causal_treatment effect_effect,5.3333,5.4154,4.8833,5.3611,5.1337,5.1275,4.8831
+33,33_label_labels_noisy_noisy labels,4.6979,5.4057,5.5672,5.322,5.143,5.3,5.0038
+34,34_fairness_fair_sensitive_sensitive attributes,4.2381,5.6287,4.975,5.341,4.9355,4.9333,4.8242
+35,35_scientific_agents_deep research_agentic,,4.5,,5.3333,4.9583,5.1006,5.0238
+36,36_quantization_compression_ptq_posttraining quantization,4.5,5.25,6.0667,8.0,5.3324,5.0821,4.7116
+37,37_imitation_imitation learning_demonstrations_expert,4.8933,5.7939,5.6038,5.2389,5.606,5.4614,4.9674
+38,38_federated_federated learning_fl_privacy,5.3333,5.1611,5.2139,5.05,4.9375,4.4638,4.5201
+39,39_segmentation_semantic segmentation_semantic_instance segmentation,2.8833,5.405,5.5139,5.6023,5.2451,5.108,4.8925
+40,40_pruning_sparsity_sparse_network,4.2976,5.5851,5.1076,5.3137,5.0798,4.8564,4.1827
+41,41_driving_autonomous driving_autonomous_traffic,6.6667,5.6875,6.83,5.3083,4.75,4.6186,4.9559
+42,42_games_equilibrium_nash_equilibria,6.125,5.595,5.7598,6.0471,6.0333,5.3262,4.9316
+43,43_inverse problems_inverse_imaging_diffusion,4.2708,5.9738,5.7444,5.4456,5.2978,5.4,4.8235
+44,44_molecular_drug_molecules_chemical,4.4833,5.3667,5.55,5.9402,5.0532,4.661,4.4934
+45,45_calibration_uncertainty_confidence_uncertainty estimation,4.2675,5.4506,5.3293,5.8611,4.7941,5.2207,4.6742
+46,46_social_agents_game_llms,,5.875,4.075,6.375,4.9879,4.8231,4.6183
+47,47_privacy_private_dp_differential privacy,3.6667,5.5769,5.4431,5.3969,5.3628,5.5279,5.0947
+48,48_bayesian optimization_bo_bayesian_acquisition,3.3889,5.2859,5.7061,4.9583,4.8114,4.8655,4.7873
+49,49_vision_vision transformers_vits_vit,4.4375,5.53,5.7635,5.9907,5.3779,5.0776,4.7826
+50,50_medical_clinical_patient_health,,5.5,3.9167,3.7222,4.3529,4.6243,4.6232
+51,51_ood_ood detection_detection_outofdistribution,3.6667,5.1667,5.3431,5.3549,5.0111,4.9569,4.6819
+52,52_adam_momentum_sgd_gradient,3.75,4.9698,4.7976,5.5616,4.5985,4.8201,4.7712
+53,53_diffusion_dllms_diffusion language_decoding,5.1667,6.125,6.0833,6.5667,5.2528,5.85,5.1898
+54,54_matrix_tensor_sparse_sketching,4.8889,5.8306,5.8114,5.7333,5.1363,5.2769,5.2105
+55,55_backdoor_backdoor attacks_attacks_trigger,4.2083,5.8055,5.7107,4.9097,4.711,4.7351,4.5982
+56,56_moe_experts_expert_routing,,5.0,5.3722,5.55,6.287,5.378,5.0592
+57,57_quantization_quantized_precision_dnn,4.4297,5.406,5.0392,4.7826,4.7725,4.6727,4.7708
+58,58_normalization_activation_networks_batch normalization,4.0864,5.4132,5.1729,4.9312,5.3194,4.8463,4.4383
+59,59_gaussian_splatting_gaussian splatting_3d,,,,5.1111,6.4583,5.5648,5.3472
+60,60_nas_search_architecture search_neural architecture,4.5333,5.4293,5.4889,5.4908,4.7883,5.063,4.412
+61,61_lora_lowrank_finetuning_lowrank adaptation,,,5.6,5.6667,5.8509,5.1911,4.6487
+62,62_domain_domain adaptation_adaptation_source,3.5588,5.2121,5.4075,5.6637,4.7172,4.4824,4.447
+63,63_gene_singlecell_cell_gene expression,4.0,5.25,5.0,5.125,4.4817,4.7905,4.4955
+64,64_formal_mathematical_theorem_proof,6.5,6.0167,5.5905,6.375,5.9583,5.5329,4.893
+65,65_equivariant_equivariance_group_symmetries,5.0722,6.1333,5.8531,6.6333,5.5635,5.338,5.1146
+66,66_quantum_classical_quantum machine_circuits,4.9167,5.4167,4.5762,5.3854,4.8033,4.8148,4.5376
+67,67_facial_face_identity_tryon,4.0,3.3333,5.0312,5.3917,5.0765,5.0439,4.6395
+68,68_flow_flow matching_matching_velocity,3.1944,5.0,4.825,6.6389,6.3,5.5579,4.9913
+69,69_action_video_action recognition_recognition,4.8667,5.7833,5.6771,5.4398,4.8237,4.9101,4.8893
+70,70_svgd_stein_sampling_variational,5.8333,5.5833,5.9375,5.5389,5.7183,5.8487,5.2365
+71,71_scaling_pretraining_data selection_selection,,6.0,5.6125,5.1667,5.5521,5.5856,5.2969
+72,72_rag_retrieval_reasoning_kgs,7.1111,6.4833,6.875,6.3056,5.7024,5.2069,4.7258
+73,73_dynamical_equations_dynamical systems_odes,4.8667,6.1,5.45,5.6571,4.8099,5.3177,4.5758
+74,74_multiagent_marl_multiagent reinforcement_cooperative,4.5556,5.2531,5.1492,4.6612,5.1722,4.9773,4.8162
+75,75_medical_report_clinical_report generation,,5.0,,6.6667,5.025,5.3034,4.6634
+76,76_causal_causal discovery_discovery_dag,6.2222,5.0833,5.5667,5.4024,5.404,5.11,4.9062
+77,77_anomaly_anomaly detection_detection_anomalies,5.1481,4.9048,5.61,5.3021,4.6492,4.6976,4.6754
+78,78_gans_gan_generative adversarial_adversarial networks,4.1298,5.3603,5.6657,4.9856,3.9181,4.2056,4.875
+79,79_rag_retrieval_retrievalaugmented_retrievalaugmented generation,6.0,6.25,6.625,6.5417,5.7037,5.3,4.5261
+80,80_segmentation_medical_image segmentation_medical image,3.3333,4.6667,4.0,5.7778,4.1877,3.7857,4.4972
+81,81_point_point cloud_cloud_point clouds,4.8095,6.2604,5.8472,6.0476,4.9886,5.0323,5.0556
+82,82_agents_security_agent_attacks,,,,,7.3333,5.3,4.8795
+83,83_modalities_multimodal_modality_multimodal learning,3.75,6.0,4.8333,5.6229,4.8758,5.22,4.8586
+84,84_prompt_prompts_prompt optimization_language,6.0,,6.65,6.0132,5.4869,4.8859,4.6694
+85,85_distillation_student_teacher_knowledge distillation,4.7333,5.4167,5.2738,5.4392,5.0673,5.2188,4.7962
+86,86_mdps_regret_rl_function approximation,5.5416,5.9333,6.2611,6.009,5.728,5.6984,5.3647
+87,87_graph_gnns_attacks_graph neural,2.8333,5.6472,4.9271,5.5177,5.2475,5.4808,4.7609
+88,88_transformers_arithmetic_length generalization_circuit,3.3333,5.8125,5.5,6.0694,5.6484,5.3874,5.1021
+89,89_motion_motion generation_human motion_motions,5.0,,,6.625,5.5357,5.3556,5.1872
+90,90_visual_vision_cortex_biological,5.175,5.8383,6.6,5.8333,5.3319,5.353,5.018
+91,91_active learning_active_al_labeling,4.3833,5.2083,5.4048,5.3344,4.9583,4.3153,4.7193
+92,92_fewshot_fewshot learning_fewshot classification_metalearning,4.3492,5.7103,5.7143,4.7949,4.862,4.4976,4.74
+93,93_3d_textto3d_multiview_2d,,,,6.4444,5.8125,5.1963,5.0147
+94,94_deepfake_forgery_detection_aigenerated,,6.0,4.225,6.0,4.3646,4.6484,4.8414
+95,95_metarl_metareinforcement_metareinforcement learning_reinforcement learning,4.2353,5.5958,5.5238,5.6367,4.5727,5.3807,4.6619
+96,96_safe_safety_constraints_safety constraints,4.1042,5.7121,5.45,5.1345,5.303,5.146,4.7896
+97,97_conformal_conformal prediction_prediction sets_coverage,,6.8333,5.8333,5.5,5.9569,5.472,4.942
+98,98_molecules_molecular_drug_molecule,4.6667,4.8889,5.4062,4.9444,4.7424,4.9987,4.429
+99,99_recurrent_recurrent neural_rnns_rnn,4.0833,5.947,6.237,6.25,5.0441,5.1507,5.1808
+100,100_tabular_tabular data_decision_tree,4.2222,4.9833,4.131,5.8974,5.2259,4.8019,4.1955
+101,101_clip_imagetext_visionlanguage_retrieval,,5.5,5.875,5.5521,5.5424,5.25,4.8976
+102,102_optimizer_memory_zo_adam,3.0,,6.3333,5.5625,5.3333,5.3956,4.9883
+103,103_traffic_spatiotemporal_urban_mobility,3.1667,4.375,5.9,4.25,4.8013,4.6802,4.6363
+104,104_weather_climate_precipitation_forecasting,,,4.25,5.1861,4.9074,4.985,4.4902
+105,105_unlearning_llm unlearning_unlearning methods_machine unlearning,4.0,,6.75,6.25,4.7778,5.5718,4.7231
+106,106_autoregressive_ar_image generation_generation,4.0,6.25,,,5.5,5.2196,5.0181
+107,107_reinforcement_reinforcement learning_rl_world,4.7667,5.7556,5.5274,4.7097,4.5729,5.069,4.9722
+108,108_knowledge graph_knowledge graphs_kg_entities,4.3333,5.3611,5.6417,5.3077,4.579,5.1205,4.9819
+109,109_icl_incontext_incontext learning_transformers,,,4.25,8.0,5.61,5.5016,5.1057
+110,110_transport_optimal transport_ot_wasserstein,,5.5625,5.0463,6.2233,5.6462,5.8381,5.0463
+111,111_time series_series_forecasting_diffusion,6.0,6.4583,5.6333,4.3929,5.4333,4.7964,4.7852
+112,112_crosslingual_translation_languages_multilingual,4.386,5.2525,5.14,6.2083,5.7262,5.3433,5.0796
+113,113_judges_llmasajudge_judge_bias,,,,7.5,5.3205,5.3261,4.8511
+114,114_tta_testtime adaptation_testtime_adaptation,,7.3333,5.75,5.75,5.4617,5.3013,4.8361
+115,115_privacy_private_dp_privacypreserving,,,6.1875,4.25,5.3825,5.4795,5.0007
+116,116_hallucination_hallucinations_lvlms_visual,,,,,5.5,5.7877,4.8123
+117,117_graph generation_graph_graphs_diffusion,3.2,5.175,6.2083,5.1389,5.2767,5.2235,4.9033
+118,118_protein_proteins_protein language_protein function,2.8334,5.9643,4.8125,5.175,5.1375,4.8992,4.7411
+119,119_exploration_curriculum_environments_intrinsic,5.4394,6.0,5.4048,4.679,4.8103,4.9643,4.3775
+120,120_watermarking_watermark_watermarks_watermarked,5.0,5.2083,5.875,5.7778,4.9141,5.646,4.7265
+121,121_vae_vaes_variational_autoencoders,3.5833,5.6553,6.1924,5.3103,5.0792,5.1976,4.6071
+122,122_speculative_draft_speculative decoding_decoding,,,,5.25,4.9583,5.4006,4.9485
+123,123_instruction_synthetic data_synthetic_instruction tuning,,,,,5.5471,5.3278,5.0391
+124,124_watermarking_watermark_watermarks_text,,,,,5.35,4.894,4.8678
+125,125_retrieval_document_query_documents,3.1111,6.25,4.9792,5.6,5.3956,4.8357,5.1333
+126,126_lora_lowrank_adaptation_peft,,4.25,,,4.9833,5.1695,4.762
+127,127_distributed_sgd_communication_decentralized,3.9679,4.8939,5.5758,5.2424,5.5347,5.2865,4.9417
+128,128_explanations_graph_gnns_explanation,,5.5417,6.3167,5.3704,5.239,4.5118,4.7069
+129,129_merging_model merging_task vectors_merged,,,4.0,6.0417,5.4917,5.3493,4.8194
+130,130_reasoning_mathematical_math_mathematical reasoning,,5.25,,5.3556,5.7119,5.2175,4.6236
+131,131_ecg_ppg_physiological_wearable,3.0,4.8148,4.7167,3.25,4.5,4.7654,4.5351
+132,132_metalearning_maml_meta_meta learning,4.8102,5.1219,6.1141,5.3417,4.7045,3.875,5.5417
+133,133_erasure_concept_concepts_unlearning,,,,,5.8333,5.2389,4.8133
+134,134_radiance_rendering_nerf_neural radiance,,5.2222,6.0,6.1312,5.2151,5.6485,5.2391
+135,135_circuit_chip_circuits_rtl,,5.25,7.0,5.625,4.3167,5.1063,4.8232
+136,136_personality_values_traits_llms,1.6667,6.25,3.0,5.875,4.9167,4.912,4.9606
+137,137_compression_image compression_video compression_codecs,4.9722,6.5,6.0687,5.2028,5.3403,5.2109,5.1155
+138,138_embedding_word_sentence_embeddings,4.4342,5.0185,4.6688,4.3,5.4071,5.18,4.5667
+139,139_reasoning_cot_thinking_traces,,,,4.8333,4.6875,5.8542,4.9321
+140,140_skill_skills_subgoal_subgoals,4.7424,5.9091,5.9318,5.8561,5.2569,5.1771,5.4722
+141,141_adversarial_attacks_vlms_visionlanguage,,,,5.75,5.0333,4.9673,4.8186
+142,142_graph_graphs_textattributed_node,,5.875,,7.5,5.0208,4.8903,4.6843
+143,143_protein_proteins_protein design_folding,,5.25,3.8,5.5625,5.468,5.3556,4.8399
+144,144_diffusion models_diffusion_backdoor_face,6.0,6.1667,6.0944,4.875,4.9356,4.8977,4.7656
+145,145_pruning_structured pruning_pruning methods_sparsity,,6.0,,5.5,5.6515,5.1667,4.565
+146,146_temporal_temporal graph_temporal graphs_graphs,4.0,5.05,4.375,6.0536,5.1631,4.9602,4.4782
+147,147_preferencebased_reward_pbrl_feedback,,,5.875,5.6458,5.5262,5.1936,5.0625
+148,148_bayesian_uncertainty_bayesian neural_bnns,4.0486,5.5985,5.8042,5.8194,5.0561,4.9472,4.3571
+149,149_saes_sae_sparse autoencoders_autoencoders,,7.0,,,4.7889,5.6257,4.9317
+150,150_sql_texttosql_table_schema,,6.5,5.75,7.1667,6.7222,5.3604,4.761
+151,151_diffusion_diffusion transformers_diffusion models_caching,,,,,5.8929,5.128,5.1365
+152,152_human_3d_garment_3d human,,4.125,7.3333,5.5208,4.9045,5.35,5.0868
+153,153_causal_causal discovery_discovery_granger,5.5556,5.9167,5.25,5.8312,4.5205,5.6935,4.984
+154,154_dna_genomic_genome_sequences,2.3333,4.75,4.7333,4.75,5.2812,4.8421,4.4877
+155,155_disentanglement_disentangled_disentangled representations_disentangled representation,4.2121,5.5189,5.4444,5.1056,5.2396,4.5093,4.69
+156,156_rl_experience_replay_reinforcement learning,4.7143,5.1217,4.8022,5.8056,5.0282,5.5152,4.4167
+157,157_molecular_chemical_molecules_molecule,4.5,6.625,4.5,5.2,5.2619,4.7575,4.7763
+158,158_registration_point_cloud_cloud registration,4.5,,4.975,5.3056,5.1438,4.975,5.072
+159,159_federated_federated finetuning_lora_finetuning,,,,6.1333,4.98,4.5824,4.8611
+160,160_shapley_valuation_shapley value_data valuation,3.3334,6.6667,6.25,5.7222,5.1548,5.4471,4.2281
+161,161_masked_mim_image modeling_masked image,,6.5278,6.9375,5.7444,5.4583,5.1472,4.7486
+162,162_object_object detection_detection_detr,4.1875,5.2083,6.2976,5.8333,4.1369,5.3278,4.9809
+163,163_lane_perception_map_hd,1.0,,6.875,6.0833,5.2944,5.3675,4.9
+164,164_testtime_testtime scaling_scaling_reasoning,,,,,,5.5333,5.0656
+165,165_coreset_selection_coreset selection_subset,4.5556,5.4896,5.25,5.4136,5.019,5.0608,4.769
+166,166_dg_domain generalization_domain_shift,3.3333,6.5,5.7318,4.9167,4.7743,4.2812,5.1214
+167,167_attacks_adversarial_reinforcement learning_reinforcement,3.7222,5.5238,5.69,5.035,5.7847,4.9288,4.9902
+168,168_cad_3d_scene_layout,,6.0,7.5,5.125,5.0357,4.8083,4.7252
+169,169_unlearning_machine unlearning_machine_forget,4.3333,,,5.9167,5.7,4.9102,4.5923
+170,170_object_object detection_detection_openvocabulary,4.0,5.75,5.2222,6.131,4.8809,5.1589,5.29
+171,171_clustering_deep clustering_clusters_cluster,4.3333,5.1923,5.5,4.75,4.25,4.4556,4.4344
+172,172_depth_depth estimation_stereo_estimation,4.6944,4.8889,7.0,6.6667,3.9222,4.8944,5.0655
+173,173_processes_gaussian_gp_gaussian processes,3.7778,6.4833,5.55,5.4833,5.7317,5.3111,5.0449
+174,174_causal_rl_reinforcement learning_reinforcement,4.1666,4.8981,5.5786,5.2857,5.4195,5.6083,4.8333
+175,175_topological_homology_persistent homology_persistence,3.3889,5.5,5.1667,5.7917,5.0909,5.6234,4.8029
+176,176_spatial_spatial reasoning_vlms_reasoning,,,,6.5,,5.4474,5.1601
+177,177_vulnerability_security_vulnerability detection_vulnerabilities,,6.3333,,3.875,4.3333,4.6,4.7226
+178,178_dataset distillation_distillation_dd_distilled,,8.3333,5.25,5.25,5.4604,5.0867,4.7435
+179,179_augmentation_mixup_data augmentation_augmented,3.2381,5.3571,5.2097,5.5833,5.4722,4.75,4.8854
+180,180_agents_multiturn_agent_agentic,,,,,4.9583,5.8917,5.132
+181,181_3d_3d object_lidar_object detection,6.0,,6.7,6.0417,5.3476,5.2667,5.0088
+182,182_text_detection_detectors_texts,3.25,,,6.5,5.2175,5.3556,4.7185
+183,183_time series_series_forecasting_series forecasting,,,2.3333,,6.2,4.7167,4.7363
+184,184_forgetting_continual_continual learning_finetuning,5.5556,4.25,6.05,6.75,6.125,5.3892,4.8238
+185,185_anomaly_anomaly detection_series anomaly_time series,1.8889,4.3333,5.7083,4.625,4.9048,4.7,4.8796
+186,186_clustering_kmeans_cluster_algorithms,4.625,6.375,6.3333,5.8929,4.5312,5.4319,4.9846
+187,187_hallucination_hallucinations_hallucination detection_detection,,,,,5.0833,5.1444,4.9048
+188,188_pathology_cancer_mil_wsis,,7.25,6.6,5.9167,4.8542,4.0681,4.5333
+189,189_nearest neighbor_search_nearest_neighbor search,5.0667,3.75,5.3667,5.6806,5.1786,4.9833,4.4682
+190,190_protein_rna_folding_sequence,7.3333,,,5.2639,4.4861,5.1367,4.8327
+191,191_clinical_disease_progression_time series,2.7778,5.0,5.4167,5.6111,5.181,4.5648,4.6565
+192,192_multitask_multitask learning_mtl_learning mtl,3.75,5.2381,5.2188,5.0067,5.1433,5.2381,5.1597
+193,193_inpainting_image_image inpainting_editing,4.0,5.375,,4.8611,5.1069,4.975,4.9259
+194,194_energy_potentials_interatomic_mlips,6.0,6.25,7.0,5.8542,5.1146,6.0769,4.7218
+195,195_membership_privacy_membership inference_mias,4.0,5.125,5.5238,4.625,5.2256,4.9606,4.6889
+196,196_imagery_remote sensing_remote_sensing,2.3333,4.3125,5.2,3.75,4.2619,4.38,4.4693
+197,197_text_text generation_generation_language generation,5.1765,5.4117,5.4167,5.4074,6.1667,5.8929,4.75
+198,198_spurious_group_spurious correlations_worstgroup,,6.0,5.5,5.5565,4.7604,5.1819,5.1389
+199,199_understanding generation_unified_multimodal_unified multimodal,2.3333,,,5.5,6.0111,5.8229,5.0278
+200,200_time series_series_series data_timeseries,3.5,5.5278,5.2333,5.4958,5.1378,4.9931,4.9139
+201,201_icl_incontext_demonstrations_incontext learning,,,6.0,6.25,4.8788,5.2417,4.8158
+202,202_symbolic regression_symbolic_regression_expressions,4.7333,6.6667,4.15,6.0667,5.3229,4.9274,4.4333
+203,203_sam_sharpnessaware_sharpness_sharpnessaware minimization,3.1666,5.3167,5.48,5.4306,5.1833,5.2,4.5222
+204,204_editing_image editing_image_generation,,4.6667,,6.75,5.0625,4.97,5.0943
+205,205_stock_market_financial_time series,,5.5,4.0555,4.9111,3.3542,4.0474,4.7306
+206,206_dialogue_conversational_conversations_dialogues,4.2857,5.5417,6.0,5.4778,5.9562,5.4244,4.6964
+207,207_point processes_event_temporal point_point,5.0833,5.7857,5.2292,5.4214,5.5,5.2345,4.9514
+208,208_missing_imputation_missing values_missingness,5.4444,5.75,5.15,5.1333,5.2917,4.7146,4.4333
+209,209_logic_logical_neurosymbolic_rules,4.9444,4.2917,4.4167,5.5444,5.32,4.3976,4.6905
+210,210_hopfield_associative_memory_associative memory,5.0,6.6095,6.1875,5.5,5.0,5.2074,5.0926
+211,211_descent_hessian_gradient_curvature,3.3333,5.0133,5.4167,5.3194,3.9833,5.55,4.9924
+212,212_hallucination_hallucinations_uncertainty_llms,,6.6667,4.25,7.5,5.0833,5.4972,5.005
+213,213_concept_cbms_concepts_concept bottleneck,,4.75,5.875,6.87,5.35,4.6622,4.9385
+214,214_privacy_private_differentially private_differentially,3.0,5.3333,6.2083,5.1905,4.475,4.7571,4.9861
+215,215_safety_jailbreak_harmful_attack,,,,,,5.1818,5.0
+216,216_pose_pose estimation_human pose_3d human,,,6.6667,5.6352,4.8667,4.8583,5.1491
+217,217_anomaly_anomaly detection_graph anomaly_detection,,,,4.5,5.6528,5.3352,4.6983
+218,218_optimizers_optimizer_learning rate_lr,4.2143,5.7292,4.9,5.975,4.2333,4.7917,4.8764
+219,219_debate_multiagent debate_mad_multiagent,,,,,5.5028,4.7738,4.6548
+220,220_inrs_implicit neural_neural representations_inr,2.8334,7.25,6.2,6.0694,5.2648,5.2367,5.2333
+221,221_hyperbolic_spd_riemannian_manifolds,,5.8,4.4722,6.1111,4.747,5.2556,4.7806
+222,222_talking_audiodriven_facial_lip,5.6667,,,4.7333,6.15,5.775,4.981
+223,223_multiagent_marl_agents_multiagent reinforcement,5.4167,6.1548,4.85,5.7,4.3929,5.3333,4.4242
+224,224_objectcentric_slot_object_ocl,,4.5,5.0833,3.9167,5.1111,4.9444,4.6094
+225,225_control_lyapunov_optimal control_controller,4.5,5.3571,4.9,5.1389,3.3542,5.1,4.9762
+226,226_chart_charts_visual_chart understanding,,,,,5.7083,5.6167,4.8373
+227,227_tabular_tabular data_data generation_synthetic,,5.75,5.5,6.7778,4.935,4.706,4.1845
+228,228_program_programs_synthesis_program synthesis,4.3667,5.7361,6.0167,3.7083,5.6667,3.25,4.7451
+229,229_4d_view_novel view_view synthesis,,,,5.75,5.7648,5.4744,5.4042
+230,230_3d_segmentation_2d_point,5.4583,,,6.0,5.1944,5.7382,5.5
+231,231_gflownets_flow networks_generative flow_flow,,,,5.9306,6.2792,5.4422,4.5385
+232,232_communication_distributed_compression_federated,,6.0333,5.1167,4.58,5.0208,5.3067,4.8939
+233,233_distillation_teacher_knowledge distillation_student,4.5,5.9167,4.6667,6.6389,6.0,5.6389,4.7262
+234,234_transfer learning_transfer_source_target,4.3333,5.2238,6.0333,4.8958,4.5788,4.8233,4.9
+235,235_planning_plans_planner_llms,,,,3.5,5.4167,4.5107,4.7982
+236,236_editing_knowledge editing_model editing_editing methods,,,5.75,7.0,6.3167,5.9051,5.1493
+237,237_reasoning_latent reasoning_cot_latent,,,6.0,,5.25,5.4333,4.9431
+238,238_offline_policy_offline reinforcement_rl,,,6.25,5.3125,5.119,5.1071,5.1444
+239,239_3d_spatial_scene_2d,4.0,,5.0,6.6667,5.4146,5.3091,5.4213
+240,240_sgd_stochastic_stochastic gradient_gradient,3.3333,5.6786,6.4944,5.4583,5.65,4.8333,5.05
+241,241_video_retrieval_moment_videos,4.5,,4.5,5.4722,4.5278,5.0028,5.2014
+242,242_imbalanced_imbalance_minority_imbalanced regression,,4.8333,5.0625,5.4,4.9479,4.7917,4.3542
+243,243_category discovery_gcd_category_generalized category,5.0,5.0,6.75,4.6667,4.7015,5.1889,4.6429
+244,244_reasoning_rlvr_verifiable_rewards,,,,,,5.875,4.8423
+245,245_federated_federated learning_communication_fl,5.6667,5.375,6.5556,5.3733,4.757,4.7729,4.6667
+246,246_shift_ood_shifts_ood generalization,6.0,5.4167,6.9,5.9357,5.02,5.125,5.5833
+247,247_pose_pose estimation_estimation_object,1.0,6.0,6.4167,5.65,5.45,5.5091,4.8833
+248,248_antibody_antibodies_binding_immune,,,7.25,5.25,5.5,5.2357,4.4026
+249,249_phylogenetic_diffusion_discrete diffusion_discrete,,,7.0,7.3333,4.9792,5.8949,5.0049
+250,250_reasoning_cot_sft_rl,,,,,4.75,4.975,5.141

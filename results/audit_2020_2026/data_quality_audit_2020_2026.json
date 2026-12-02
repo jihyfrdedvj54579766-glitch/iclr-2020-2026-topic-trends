@@ -1,0 +1,161 @@
+{
+  "generated_for": "ICLR 2020-2026 unified database audit",
+  "totals": {
+    "papers": 50106,
+    "reviews": 201658,
+    "reviews_rated": 201658,
+    "duplicate_paper_keys": 0,
+    "accept": 15527,
+    "reject": 23690,
+    "unknown": 0
+  },
+  "per_year": [
+    {
+      "year": 2020,
+      "papers": 2213,
+      "with_title": 2213,
+      "with_abstract": 2213,
+      "official_reviews": 7775,
+      "reviews_rated": 7775,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "rating": 7775
+      },
+      "papers_with_avg_rating": 2213,
+      "accept": 687,
+      "reject": 1526,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.3104,
+      "topic_coverage": 2213
+    },
+    {
+      "year": 2021,
+      "papers": 2594,
+      "with_title": 2594,
+      "with_abstract": 2594,
+      "official_reviews": 11508,
+      "reviews_rated": 11508,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "rating": 11508
+      },
+      "papers_with_avg_rating": 2594,
+      "accept": 859,
+      "reject": 1735,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.3311,
+      "topic_coverage": 2594
+    },
+    {
+      "year": 2022,
+      "papers": 2617,
+      "with_title": 2617,
+      "with_abstract": 2617,
+      "official_reviews": 13161,
+      "reviews_rated": 13161,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "recommendation": 13161
+      },
+      "papers_with_avg_rating": 2617,
+      "accept": 1094,
+      "reject": 1523,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.418,
+      "topic_coverage": 2617
+    },
+    {
+      "year": 2023,
+      "papers": 3792,
+      "with_title": 3792,
+      "with_abstract": 3792,
+      "official_reviews": 18579,
+      "reviews_rated": 18579,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "recommendation": 18579
+      },
+      "papers_with_avg_rating": 3792,
+      "accept": 1573,
+      "reject": 2219,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.4148,
+      "topic_coverage": 3792
+    },
+    {
+      "year": 2024,
+      "papers": 7404,
+      "with_title": 7404,
+      "with_abstract": 7404,
+      "official_reviews": 28028,
+      "reviews_rated": 28028,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "rating": 28028
+      },
+      "papers_with_avg_rating": 7262,
+      "accept": 2260,
+      "reject": 3431,
+      "unknown": 0,
+      "withdraw": 1660,
+      "desk_reject": 53,
+      "acceptance_rate_known_only": 0.3971,
+      "topic_coverage": 7404
+    },
+    {
+      "year": 2025,
+      "papers": 11672,
+      "with_title": 11672,
+      "with_abstract": 11672,
+      "official_reviews": 46748,
+      "reviews_rated": 46748,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "rating": 46748
+      },
+      "papers_with_avg_rating": 11520,
+      "accept": 3703,
+      "reject": 4911,
+      "unknown": 0,
+      "withdraw": 2988,
+      "desk_reject": 70,
+      "acceptance_rate_known_only": 0.4299,
+      "topic_coverage": 11672
+    },
+    {
+      "year": 2026,
+      "papers": 19814,
+      "with_title": 19814,
+      "with_abstract": 19814,
+      "official_reviews": 75859,
+      "reviews_rated": 75859,
+      "reviews_rated_pct": 1.0,
+      "rating_fields": {
+        "rating": 75859
+      },
+      "papers_with_avg_rating": 19474,
+      "accept": 5351,
+      "reject": 8345,
+      "unknown": 0,
+      "withdraw": 5210,
+      "desk_reject": 908,
+      "acceptance_rate_known_only": 0.3907,
+      "topic_coverage": 19814
+    }
+  ],
+  "compliance": {
+    "no_zero_fill_for_missing_rating": true,
+    "unknown_not_counted_as_reject": true,
+    "forum_unique_per_year": true,
+    "all_years_present": true,
+    "rating_never_fabricated": true
+  }
+}

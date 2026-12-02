@@ -1,0 +1,404 @@
+{
+  "alignment_table": [
+    {
+      "year": 2020,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2020,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2020,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2020,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2021,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2021,
+      "raw_score": 2,
+      "unified_10": 2,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2021,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2021,
+      "raw_score": 4,
+      "unified_10": 4,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2021,
+      "raw_score": 5,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2021,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2021,
+      "raw_score": 7,
+      "unified_10": 7,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2021,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2021,
+      "raw_score": 9,
+      "unified_10": 9,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2021,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2022,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2022,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2022,
+      "raw_score": 5,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2022,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2022,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2022,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2023,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2023,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2023,
+      "raw_score": 5,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2023,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2023,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2023,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2024,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2024,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2024,
+      "raw_score": 5,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2024,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2024,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2024,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2025,
+      "raw_score": 1,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2025,
+      "raw_score": 3,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2025,
+      "raw_score": 5,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2025,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2025,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2025,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    },
+    {
+      "year": 2026,
+      "raw_score": 0,
+      "unified_10": 1,
+      "semantic_level": "strong_reject",
+      "semantic_label_cn": "强拒绝"
+    },
+    {
+      "year": 2026,
+      "raw_score": 2,
+      "unified_10": 3,
+      "semantic_level": "reject",
+      "semantic_label_cn": "拒稿"
+    },
+    {
+      "year": 2026,
+      "raw_score": 4,
+      "unified_10": 5,
+      "semantic_level": "weak_reject",
+      "semantic_label_cn": "弱拒/门槛下"
+    },
+    {
+      "year": 2026,
+      "raw_score": 6,
+      "unified_10": 6,
+      "semantic_level": "weak_accept",
+      "semantic_label_cn": "弱接受/门槛上"
+    },
+    {
+      "year": 2026,
+      "raw_score": 8,
+      "unified_10": 8,
+      "semantic_level": "accept",
+      "semantic_label_cn": "接受"
+    },
+    {
+      "year": 2026,
+      "raw_score": 10,
+      "unified_10": 10,
+      "semantic_level": "strong_accept",
+      "semantic_label_cn": "强接受"
+    }
+  ],
+  "yearly": [
+    {
+      "year": 2020,
+      "scale": "1/3/6/8",
+      "n_reviews": 7775,
+      "mean_review_raw": 4.1837,
+      "mean_review_unified": 4.1837,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 2213,
+      "mean_paper_raw": 4.4181,
+      "mean_paper_unified": 4.4181,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2021,
+      "scale": "1/2/3/4/5/6/7/8/9/10",
+      "n_reviews": 11508,
+      "mean_review_raw": 5.3612,
+      "mean_review_unified": 5.3612,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 2594,
+      "mean_paper_raw": 5.5104,
+      "mean_paper_unified": 5.5104,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2022,
+      "scale": "1/3/5/6/8/10",
+      "n_reviews": 13161,
+      "mean_review_raw": 5.1949,
+      "mean_review_unified": 5.1949,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 2617,
+      "mean_paper_raw": 5.5213,
+      "mean_paper_unified": 5.5213,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2023,
+      "scale": "1/3/5/6/8/10",
+      "n_reviews": 18579,
+      "mean_review_raw": 5.1661,
+      "mean_review_unified": 5.1661,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 3792,
+      "mean_paper_raw": 5.4752,
+      "mean_paper_unified": 5.4752,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2024,
+      "scale": "1/3/5/6/8/10",
+      "n_reviews": 28028,
+      "mean_review_raw": 5.1457,
+      "mean_review_unified": 5.1457,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 7262,
+      "mean_paper_raw": 5.1399,
+      "mean_paper_unified": 5.1399,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2025,
+      "scale": "1/3/5/6/8/10",
+      "n_reviews": 46748,
+      "mean_review_raw": 5.1499,
+      "mean_review_unified": 5.1499,
+      "delta_review": 0.0,
+      "n_papers_with_rating": 11520,
+      "mean_paper_raw": 5.1496,
+      "mean_paper_unified": 5.1496,
+      "delta_paper": 0.0
+    },
+    {
+      "year": 2026,
+      "scale": "0/2/4/6/8/10",
+      "n_reviews": 75859,
+      "mean_review_raw": 4.2055,
+      "mean_review_unified": 4.8771,
+      "delta_review": 0.6716,
+      "n_papers_with_rating": 19474,
+      "mean_paper_raw": 4.2027,
+      "mean_paper_unified": 4.8749,
+      "delta_paper": 0.6722
+    }
+  ],
+  "unmapped_note": {},
+  "caveats": [
+    "2026 采用新量表 0/2/4/6/8/10（官方与数据集 manifest 均已确认）；其 6/8/10 与既往一致，0/2/4 对应既往 1/3/5（门槛下移一档）。",
+    "对齐只修正‘标尺’差异；若某年审稿人整体更保守，属真实信号，不应对齐掉。",
+    "另提供与量表无关的年内百分位口径（见 16 号脚本）作为稳健参照。"
+  ]
+}

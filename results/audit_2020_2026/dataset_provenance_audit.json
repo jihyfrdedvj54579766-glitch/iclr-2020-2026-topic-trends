@@ -1,0 +1,83 @@
+{
+  "dataset": "qhjqhj00/iclr-openreview-reviews v1.0",
+  "release_published": "2026-05-08T04:50:23Z",
+  "repo_commits": 1,
+  "fetch_time": "2026-05-08",
+  "compare_vs_official": [
+    {
+      "year": 2021,
+      "official_all_forum": 3015,
+      "dump_forum": 2594,
+      "intersection": 2594,
+      "only_in_official": 421,
+      "only_in_dump": 0,
+      "official_blind_submission": 2594,
+      "dump_equals_blind": true,
+      "missing_are_withdraw": 403,
+      "missing_are_desk_reject": 18,
+      "missing_pct_withdraw": 0.9572
+    },
+    {
+      "year": 2022,
+      "official_all_forum": 3423,
+      "dump_forum": 2617,
+      "intersection": 2617,
+      "only_in_official": 806,
+      "only_in_dump": 0,
+      "official_blind_submission": 2617,
+      "dump_equals_blind": true,
+      "missing_are_withdraw": 780,
+      "missing_are_desk_reject": 27,
+      "missing_pct_withdraw": 0.9677
+    },
+    {
+      "year": 2023,
+      "official_all_forum": 4971,
+      "dump_forum": 3792,
+      "intersection": 3792,
+      "only_in_official": 1179,
+      "only_in_dump": 0,
+      "official_blind_submission": 3792,
+      "dump_equals_blind": true,
+      "missing_are_withdraw": 1147,
+      "missing_are_desk_reject": 32,
+      "missing_pct_withdraw": 0.9729
+    }
+  ],
+  "acceptance_rate_impact": [
+    {
+      "year": 2021,
+      "official_accept": 860,
+      "official_reject": 1756,
+      "official_forum": 3015,
+      "rate_known_only_official": 0.3287,
+      "rate_all_submissions_official": 0.2852,
+      "rate_known_only_dump": 0.3311
+    },
+    {
+      "year": 2022,
+      "official_accept": 1095,
+      "official_reject": 1582,
+      "official_forum": 3423,
+      "rate_known_only_official": 0.409,
+      "rate_all_submissions_official": 0.3199,
+      "rate_known_only_dump": 0.418
+    },
+    {
+      "year": 2023,
+      "official_accept": 1575,
+      "official_reject": 2286,
+      "official_forum": 4971,
+      "rate_known_only_official": 0.4079,
+      "rate_all_submissions_official": 0.3168,
+      "rate_known_only_dump": 0.4148
+    }
+  ],
+  "year_2026_undecided": {
+    "no_decision_papers": 5639,
+    "with_reviews": 5299,
+    "with_reviews_pct": 0.9397,
+    "decided_papers": 14175,
+    "note": "2026 抓取于 2026-05-08，当时仍在决定阶段；无决定论文多为在审稿，已归 Unknown 未并入 Reject。"
+  }
+}

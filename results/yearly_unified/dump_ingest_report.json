@@ -1,0 +1,114 @@
+[
+  {
+    "year": 2020,
+    "papers": 2213,
+    "replies_total": 21974,
+    "official_reviews": 7775,
+    "reviews_with_numeric_rating": 7775,
+    "rating_field_distribution": {
+      "rating": 7775
+    },
+    "with_title": 2213,
+    "with_abstract": 2213,
+    "with_review": 2213,
+    "accept": 687,
+    "reject": 1526,
+    "unknown": 0
+  },
+  {
+    "year": 2021,
+    "papers": 2594,
+    "replies_total": 33728,
+    "official_reviews": 11508,
+    "reviews_with_numeric_rating": 11508,
+    "rating_field_distribution": {
+      "rating": 11508
+    },
+    "with_title": 2594,
+    "with_abstract": 2594,
+    "with_review": 2594,
+    "accept": 859,
+    "reject": 1735,
+    "unknown": 0
+  },
+  {
+    "year": 2022,
+    "papers": 2617,
+    "replies_total": 44527,
+    "official_reviews": 13161,
+    "reviews_with_numeric_rating": 13161,
+    "rating_field_distribution": {
+      "recommendation": 13161
+    },
+    "with_title": 2617,
+    "with_abstract": 2617,
+    "with_review": 2617,
+    "accept": 1094,
+    "reject": 1523,
+    "unknown": 0
+  },
+  {
+    "year": 2023,
+    "papers": 3792,
+    "replies_total": 62147,
+    "official_reviews": 18579,
+    "reviews_with_numeric_rating": 18579,
+    "rating_field_distribution": {
+      "recommendation": 18579
+    },
+    "with_title": 3792,
+    "with_abstract": 3792,
+    "with_review": 3792,
+    "accept": 1573,
+    "reject": 2219,
+    "unknown": 0
+  },
+  {
+    "year": 2024,
+    "papers": 7404,
+    "replies_total": 110213,
+    "official_reviews": 28028,
+    "reviews_with_numeric_rating": 28028,
+    "rating_field_distribution": {
+      "rating": 28028
+    },
+    "with_title": 7404,
+    "with_abstract": 7404,
+    "with_review": 7262,
+    "accept": 2260,
+    "reject": 3431,
+    "unknown": 0
+  },
+  {
+    "year": 2025,
+    "papers": 11672,
+    "replies_total": 213422,
+    "official_reviews": 46748,
+    "reviews_with_numeric_rating": 46748,
+    "rating_field_distribution": {
+      "rating": 46748
+    },
+    "with_title": 11672,
+    "with_abstract": 11672,
+    "with_review": 11520,
+    "accept": 3703,
+    "reject": 4911,
+    "unknown": 0
+  },
+  {
+    "year": 2026,
+    "papers": 19814,
+    "replies_total": 284355,
+    "official_reviews": 75859,
+    "reviews_with_numeric_rating": 75859,
+    "rating_field_distribution": {
+      "rating": 75859
+    },
+    "with_title": 19814,
+    "with_abstract": 19814,
+    "with_review": 19474,
+    "accept": 5351,
+    "reject": 8345,
+    "unknown": 0
+  }
+]

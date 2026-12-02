@@ -1,0 +1,482 @@
+{
+  "n_papers": 50106,
+  "n_topics": 251,
+  "n_outlier": 15849,
+  "year_statistics": [
+    {
+      "year": 2020,
+      "papers": 2213,
+      "accept": 687,
+      "reject": 1526,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.3104,
+      "papers_with_rating": 2213,
+      "mean_paper_rating": 4.4181
+    },
+    {
+      "year": 2021,
+      "papers": 2594,
+      "accept": 859,
+      "reject": 1735,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.3311,
+      "papers_with_rating": 2594,
+      "mean_paper_rating": 5.5104
+    },
+    {
+      "year": 2022,
+      "papers": 2617,
+      "accept": 1094,
+      "reject": 1523,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.418,
+      "papers_with_rating": 2617,
+      "mean_paper_rating": 5.5213
+    },
+    {
+      "year": 2023,
+      "papers": 3792,
+      "accept": 1573,
+      "reject": 2219,
+      "unknown": 0,
+      "withdraw": 0,
+      "desk_reject": 0,
+      "acceptance_rate_known_only": 0.4148,
+      "papers_with_rating": 3792,
+      "mean_paper_rating": 5.4752
+    },
+    {
+      "year": 2024,
+      "papers": 7404,
+      "accept": 2260,
+      "reject": 3431,
+      "unknown": 0,
+      "withdraw": 1660,
+      "desk_reject": 53,
+      "acceptance_rate_known_only": 0.3971,
+      "papers_with_rating": 7262,
+      "mean_paper_rating": 5.1399
+    },
+    {
+      "year": 2025,
+      "papers": 11672,
+      "accept": 3703,
+      "reject": 4911,
+      "unknown": 0,
+      "withdraw": 2988,
+      "desk_reject": 70,
+      "acceptance_rate_known_only": 0.4299,
+      "papers_with_rating": 11520,
+      "mean_paper_rating": 5.1496
+    },
+    {
+      "year": 2026,
+      "papers": 19814,
+      "accept": 5351,
+      "reject": 8345,
+      "unknown": 0,
+      "withdraw": 5210,
+      "desk_reject": 908,
+      "acceptance_rate_known_only": 0.3907,
+      "papers_with_rating": 19474,
+      "mean_paper_rating": 4.2027
+    }
+  ],
+  "rating_scale_by_year": [
+    {
+      "year": 2020,
+      "n_reviews_rated": 7775,
+      "min": 1.0,
+      "max": 8.0,
+      "mean": 4.1837,
+      "p25": 3.0,
+      "p50": 3.0,
+      "p75": 6.0,
+      "distinct_values": 4
+    },
+    {
+      "year": 2021,
+      "n_reviews_rated": 11508,
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.3612,
+      "p25": 4.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "distinct_values": 10
+    },
+    {
+      "year": 2022,
+      "n_reviews_rated": 13161,
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.1949,
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "distinct_values": 6
+    },
+    {
+      "year": 2023,
+      "n_reviews_rated": 18579,
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.1661,
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "distinct_values": 6
+    },
+    {
+      "year": 2024,
+      "n_reviews_rated": 28028,
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.1457,
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "distinct_values": 6
+    },
+    {
+      "year": 2025,
+      "n_reviews_rated": 46748,
+      "min": 1.0,
+      "max": 10.0,
+      "mean": 5.1499,
+      "p25": 3.0,
+      "p50": 5.0,
+      "p75": 6.0,
+      "distinct_values": 6
+    },
+    {
+      "year": 2026,
+      "n_reviews_rated": 75859,
+      "min": 0.0,
+      "max": 10.0,
+      "mean": 4.2055,
+      "p25": 2.0,
+      "p50": 4.0,
+      "p75": 6.0,
+      "distinct_values": 6
+    }
+  ],
+  "rising_topics": [
+    {
+      "topic": 6,
+      "topic_name": "6_preference_reward_preferences_alignment",
+      "total": 557,
+      "share_early_2020_2022": 0.001,
+      "share_late_2024_2026": 0.01957,
+      "share_delta": 0.01857,
+      "share_ratio": 19.547,
+      "trend": "rising"
+    },
+    {
+      "topic": 5,
+      "topic_name": "5_safety_jailbreak_attacks_attack",
+      "total": 600,
+      "share_early_2020_2022": 0.00248,
+      "share_late_2024_2026": 0.01941,
+      "share_delta": 0.01693,
+      "share_ratio": 7.826,
+      "trend": "rising"
+    },
+    {
+      "topic": 7,
+      "topic_name": "7_diffusion_diffusion models_sampling_denoising",
+      "total": 498,
+      "share_early_2020_2022": 0.00424,
+      "share_late_2024_2026": 0.01736,
+      "share_delta": 0.01312,
+      "share_ratio": 4.093,
+      "trend": "rising"
+    },
+    {
+      "topic": 11,
+      "topic_name": "11_agents_gui_agent_tool",
+      "total": 429,
+      "share_early_2020_2022": 0.00059,
+      "share_late_2024_2026": 0.01318,
+      "share_delta": 0.01259,
+      "share_ratio": 22.292,
+      "trend": "rising"
+    },
+    {
+      "topic": 15,
+      "topic_name": "15_texttoimage_generation_image_t2i",
+      "total": 375,
+      "share_early_2020_2022": 0.00093,
+      "share_late_2024_2026": 0.01289,
+      "share_delta": 0.01196,
+      "share_ratio": 13.888,
+      "trend": "rising"
+    },
+    {
+      "topic": 1,
+      "topic_name": "1_manipulation_robot_robotic_embodied",
+      "total": 863,
+      "share_early_2020_2022": 0.015,
+      "share_late_2024_2026": 0.0256,
+      "share_delta": 0.0106,
+      "share_ratio": 1.706,
+      "trend": "rising"
+    },
+    {
+      "topic": 14,
+      "topic_name": "14_brain_eeg_fmri_decoding",
+      "total": 379,
+      "share_early_2020_2022": 0.00314,
+      "share_late_2024_2026": 0.01209,
+      "share_delta": 0.00895,
+      "share_ratio": 3.852,
+      "trend": "rising"
+    },
+    {
+      "topic": 22,
+      "topic_name": "22_video_video understanding_videos_temporal",
+      "total": 263,
+      "share_early_2020_2022": 0.00041,
+      "share_late_2024_2026": 0.0087,
+      "share_delta": 0.00829,
+      "share_ratio": 21.203,
+      "trend": "rising"
+    },
+    {
+      "topic": 23,
+      "topic_name": "23_visual_mllms_multimodal_tokens",
+      "total": 262,
+      "share_early_2020_2022": 0.00058,
+      "share_late_2024_2026": 0.00867,
+      "share_delta": 0.00809,
+      "share_ratio": 14.865,
+      "trend": "rising"
+    },
+    {
+      "topic": 18,
+      "topic_name": "18_restoration_superresolution_image_sr",
+      "total": 298,
+      "share_early_2020_2022": 0.00242,
+      "share_late_2024_2026": 0.01008,
+      "share_delta": 0.00766,
+      "share_ratio": 4.162,
+      "trend": "rising"
+    }
+  ],
+  "falling_topics": [
+    {
+      "topic": 33,
+      "topic_name": "33_label_labels_noisy_noisy labels",
+      "total": 219,
+      "share_early_2020_2022": 0.01463,
+      "share_late_2024_2026": 0.00472,
+      "share_delta": -0.00991,
+      "share_ratio": 0.323,
+      "trend": "falling"
+    },
+    {
+      "topic": 57,
+      "topic_name": "57_quantization_quantized_precision_dnn",
+      "total": 167,
+      "share_early_2020_2022": 0.01488,
+      "share_late_2024_2026": 0.00302,
+      "share_delta": -0.01186,
+      "share_ratio": 0.203,
+      "trend": "falling"
+    },
+    {
+      "topic": 40,
+      "topic_name": "40_pruning_sparsity_sparse_network",
+      "total": 197,
+      "share_early_2020_2022": 0.01602,
+      "share_late_2024_2026": 0.00397,
+      "share_delta": -0.01205,
+      "share_ratio": 0.248,
+      "trend": "falling"
+    },
+    {
+      "topic": 92,
+      "topic_name": "92_fewshot_fewshot learning_fewshot classification_metalearning",
+      "total": 119,
+      "share_early_2020_2022": 0.01393,
+      "share_late_2024_2026": 0.0017,
+      "share_delta": -0.01222,
+      "share_ratio": 0.122,
+      "trend": "falling"
+    },
+    {
+      "topic": 60,
+      "topic_name": "60_nas_search_architecture search_neural architecture",
+      "total": 161,
+      "share_early_2020_2022": 0.01559,
+      "share_late_2024_2026": 0.00294,
+      "share_delta": -0.01265,
+      "share_ratio": 0.189,
+      "trend": "falling"
+    },
+    {
+      "topic": 78,
+      "topic_name": "78_gans_gan_generative adversarial_adversarial networks",
+      "total": 130,
+      "share_early_2020_2022": 0.01825,
+      "share_late_2024_2026": 0.00118,
+      "share_delta": -0.01707,
+      "share_ratio": 0.065,
+      "trend": "falling"
+    },
+    {
+      "topic": 17,
+      "topic_name": "17_relu_networks_relu networks_neural networks",
+      "total": 321,
+      "share_early_2020_2022": 0.02573,
+      "share_late_2024_2026": 0.00665,
+      "share_delta": -0.01908,
+      "share_ratio": 0.258,
+      "trend": "falling"
+    },
+    {
+      "topic": 8,
+      "topic_name": "8_policy_offline_rl_reinforcement learning",
+      "total": 483,
+      "share_early_2020_2022": 0.03097,
+      "share_late_2024_2026": 0.01095,
+      "share_delta": -0.02001,
+      "share_ratio": 0.354,
+      "trend": "falling"
+    },
+    {
+      "topic": 0,
+      "topic_name": "0_graph_gnns_node_graphs",
+      "total": 1164,
+      "share_early_2020_2022": 0.05905,
+      "share_late_2024_2026": 0.03206,
+      "share_delta": -0.02699,
+      "share_ratio": 0.543,
+      "trend": "falling"
+    },
+    {
+      "topic": 2,
+      "topic_name": "2_adversarial_attacks_adversarial training_adversarial examples",
+      "total": 837,
+      "share_early_2020_2022": 0.06771,
+      "share_late_2024_2026": 0.01816,
+      "share_delta": -0.04955,
+      "share_ratio": 0.268,
+      "trend": "falling"
+    }
+  ],
+  "largest_topics": [
+    {
+      "topic": 0,
+      "topic_name": "0_graph_gnns_node_graphs",
+      "total": 1164,
+      "share_early_2020_2022": 0.05905,
+      "share_late_2024_2026": 0.03206,
+      "share_delta": -0.02699,
+      "share_ratio": 0.543,
+      "trend": "falling"
+    },
+    {
+      "topic": 1,
+      "topic_name": "1_manipulation_robot_robotic_embodied",
+      "total": 863,
+      "share_early_2020_2022": 0.015,
+      "share_late_2024_2026": 0.0256,
+      "share_delta": 0.0106,
+      "share_ratio": 1.706,
+      "trend": "rising"
+    },
+    {
+      "topic": 2,
+      "topic_name": "2_adversarial_attacks_adversarial training_adversarial examples",
+      "total": 837,
+      "share_early_2020_2022": 0.06771,
+      "share_late_2024_2026": 0.01816,
+      "share_delta": -0.04955,
+      "share_ratio": 0.268,
+      "trend": "falling"
+    },
+    {
+      "topic": 3,
+      "topic_name": "3_speech_audio_music_acoustic",
+      "total": 672,
+      "share_early_2020_2022": 0.0166,
+      "share_late_2024_2026": 0.02022,
+      "share_delta": 0.00362,
+      "share_ratio": 1.218,
+      "trend": "rising"
+    },
+    {
+      "topic": 4,
+      "topic_name": "4_kv_cache_kv cache_longcontext",
+      "total": 627,
+      "share_early_2020_2022": 0.01831,
+      "share_late_2024_2026": 0.01783,
+      "share_delta": -0.00047,
+      "share_ratio": 0.974,
+      "trend": "stable"
+    },
+    {
+      "topic": 5,
+      "topic_name": "5_safety_jailbreak_attacks_attack",
+      "total": 600,
+      "share_early_2020_2022": 0.00248,
+      "share_late_2024_2026": 0.01941,
+      "share_delta": 0.01693,
+      "share_ratio": 7.826,
+      "trend": "rising"
+    },
+    {
+      "topic": 6,
+      "topic_name": "6_preference_reward_preferences_alignment",
+      "total": 557,
+      "share_early_2020_2022": 0.001,
+      "share_late_2024_2026": 0.01957,
+      "share_delta": 0.01857,
+      "share_ratio": 19.547,
+      "trend": "rising"
+    },
+    {
+      "topic": 7,
+      "topic_name": "7_diffusion_diffusion models_sampling_denoising",
+      "total": 498,
+      "share_early_2020_2022": 0.00424,
+      "share_late_2024_2026": 0.01736,
+      "share_delta": 0.01312,
+      "share_ratio": 4.093,
+      "trend": "rising"
+    },
+    {
+      "topic": 8,
+      "topic_name": "8_policy_offline_rl_reinforcement learning",
+      "total": 483,
+      "share_early_2020_2022": 0.03097,
+      "share_late_2024_2026": 0.01095,
+      "share_delta": -0.02001,
+      "share_ratio": 0.354,
+      "trend": "falling"
+    },
+    {
+      "topic": 9,
+      "topic_name": "9_federated_federated learning_fl_clients",
+      "total": 450,
+      "share_early_2020_2022": 0.01217,
+      "share_late_2024_2026": 0.01385,
+      "share_delta": 0.00169,
+      "share_ratio": 1.139,
+      "trend": "rising"
+    }
+  ],
+  "notes": [
+    "评分尺度跨年不同，逐年独立统计；跨年比较需谨慎，建议看年内相对水平。",
+    "录用率分母为 Accept+Reject，不含 Unknown。",
+    "Outlier(Topic -1) 不当作主题。",
+    "主题趋势以‘占当年已分配论文的份额’衡量，规避总量增长影响。"
+  ]
+}

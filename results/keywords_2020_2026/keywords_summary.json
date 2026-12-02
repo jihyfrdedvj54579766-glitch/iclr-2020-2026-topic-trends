@@ -1,0 +1,880 @@
+{
+  "coverage_by_year": [
+    {
+      "year": 2020,
+      "papers": 2213,
+      "papers_with_keywords": 1987,
+      "coverage_pct": 0.8979,
+      "avg_keywords_per_paper": 3.6,
+      "distinct_keywords": 3684,
+      "total_keyword_instances": 7148
+    },
+    {
+      "year": 2021,
+      "papers": 2594,
+      "papers_with_keywords": 2331,
+      "coverage_pct": 0.8986,
+      "avg_keywords_per_paper": 3.688,
+      "distinct_keywords": 4299,
+      "total_keyword_instances": 8591
+    },
+    {
+      "year": 2022,
+      "papers": 2617,
+      "papers_with_keywords": 2286,
+      "coverage_pct": 0.8735,
+      "avg_keywords_per_paper": 3.705,
+      "distinct_keywords": 4476,
+      "total_keyword_instances": 8463
+    },
+    {
+      "year": 2023,
+      "papers": 3792,
+      "papers_with_keywords": 3241,
+      "coverage_pct": 0.8547,
+      "avg_keywords_per_paper": 3.642,
+      "distinct_keywords": 5968,
+      "total_keyword_instances": 11793
+    },
+    {
+      "year": 2024,
+      "papers": 7404,
+      "papers_with_keywords": 7396,
+      "coverage_pct": 0.9989,
+      "avg_keywords_per_paper": 3.503,
+      "distinct_keywords": 11582,
+      "total_keyword_instances": 25894
+    },
+    {
+      "year": 2025,
+      "papers": 11672,
+      "papers_with_keywords": 11653,
+      "coverage_pct": 0.9984,
+      "avg_keywords_per_paper": 3.448,
+      "distinct_keywords": 16859,
+      "total_keyword_instances": 40142
+    },
+    {
+      "year": 2026,
+      "papers": 19814,
+      "papers_with_keywords": 19789,
+      "coverage_pct": 0.9987,
+      "avg_keywords_per_paper": 3.509,
+      "distinct_keywords": 27426,
+      "total_keyword_instances": 69388
+    }
+  ],
+  "top50_keywords_overall": [
+    {
+      "keyword": "reinforcement learning",
+      "count": 3142
+    },
+    {
+      "keyword": "diffusion models",
+      "count": 1978
+    },
+    {
+      "keyword": "graph neural network",
+      "count": 1438
+    },
+    {
+      "keyword": "representation learning",
+      "count": 1291
+    },
+    {
+      "keyword": "interpretability",
+      "count": 847
+    },
+    {
+      "keyword": "federated learning",
+      "count": 839
+    },
+    {
+      "keyword": "vision-language model",
+      "count": 733
+    },
+    {
+      "keyword": "generative models",
+      "count": 712
+    },
+    {
+      "keyword": "self-supervised learning",
+      "count": 696
+    },
+    {
+      "keyword": "language model",
+      "count": 667
+    },
+    {
+      "keyword": "reasoning",
+      "count": 662
+    },
+    {
+      "keyword": "robustness",
+      "count": 658
+    },
+    {
+      "keyword": "continual learning",
+      "count": 616
+    },
+    {
+      "keyword": "contrastive learning",
+      "count": 570
+    },
+    {
+      "keyword": "computer vision",
+      "count": 510
+    },
+    {
+      "keyword": "transfer learning",
+      "count": 466
+    },
+    {
+      "keyword": "in-context learning",
+      "count": 430
+    },
+    {
+      "keyword": "alignment",
+      "count": 393
+    },
+    {
+      "keyword": "knowledge distillation",
+      "count": 391
+    },
+    {
+      "keyword": "evaluation",
+      "count": 386
+    },
+    {
+      "keyword": "generative model",
+      "count": 382
+    },
+    {
+      "keyword": "unsupervised learning",
+      "count": 371
+    },
+    {
+      "keyword": "natural language processing",
+      "count": 355
+    },
+    {
+      "keyword": "diffusion",
+      "count": 355
+    },
+    {
+      "keyword": "adversarial robustness",
+      "count": 353
+    },
+    {
+      "keyword": "fairness",
+      "count": 342
+    },
+    {
+      "keyword": "deep reinforcement learning",
+      "count": 333
+    },
+    {
+      "keyword": "optimal transport",
+      "count": 307
+    },
+    {
+      "keyword": "meta-learning",
+      "count": 305
+    },
+    {
+      "keyword": "time series",
+      "count": 304
+    },
+    {
+      "keyword": "retrieval-augmented generation",
+      "count": 300
+    },
+    {
+      "keyword": "fine-tuning",
+      "count": 291
+    },
+    {
+      "keyword": "uncertainty quantification",
+      "count": 291
+    },
+    {
+      "keyword": "offline reinforcement learning",
+      "count": 289
+    },
+    {
+      "keyword": "quantization",
+      "count": 287
+    },
+    {
+      "keyword": "data augmentation",
+      "count": 286
+    },
+    {
+      "keyword": "safety",
+      "count": 283
+    },
+    {
+      "keyword": "flow matching",
+      "count": 283
+    },
+    {
+      "keyword": "differential privacy",
+      "count": 281
+    },
+    {
+      "keyword": "attention",
+      "count": 279
+    },
+    {
+      "keyword": "multi-agent reinforcement learning",
+      "count": 272
+    },
+    {
+      "keyword": "imitation learning",
+      "count": 271
+    },
+    {
+      "keyword": "video generation",
+      "count": 270
+    },
+    {
+      "keyword": "image generation",
+      "count": 266
+    },
+    {
+      "keyword": "multimodal learning",
+      "count": 264
+    },
+    {
+      "keyword": "explainability",
+      "count": 262
+    },
+    {
+      "keyword": "few-shot learning",
+      "count": 260
+    },
+    {
+      "keyword": "mechanistic interpretability",
+      "count": 252
+    },
+    {
+      "keyword": "robotics",
+      "count": 247
+    },
+    {
+      "keyword": "semi-supervised learning",
+      "count": 247
+    }
+  ],
+  "rising_keywords": [
+    {
+      "keyword": "diffusion models",
+      "total": 1978,
+      "rate_2020": 0.0,
+      "rate_2021": 0.00116,
+      "rate_2022": 0.00382,
+      "rate_2023": 0.01741,
+      "rate_2024": 0.05551,
+      "rate_2025": 0.05689,
+      "rate_2026": 0.04159,
+      "rate_early_2020_2022": 0.00166,
+      "rate_late_2024_2026": 0.05133,
+      "rate_delta": 0.04967,
+      "rate_ratio": 30.935
+    },
+    {
+      "keyword": "vision-language model",
+      "total": 733,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.00038,
+      "rate_2023": 0.00132,
+      "rate_2024": 0.01013,
+      "rate_2025": 0.01482,
+      "rate_2026": 0.02417,
+      "rate_early_2020_2022": 0.00013,
+      "rate_late_2024_2026": 0.01638,
+      "rate_delta": 0.01625,
+      "rate_ratio": 128.563
+    },
+    {
+      "keyword": "language model",
+      "total": 667,
+      "rate_2020": 0.00316,
+      "rate_2021": 0.00501,
+      "rate_2022": 0.0065,
+      "rate_2023": 0.0116,
+      "rate_2024": 0.01945,
+      "rate_2025": 0.01859,
+      "rate_2026": 0.01136,
+      "rate_early_2020_2022": 0.00489,
+      "rate_late_2024_2026": 0.01647,
+      "rate_delta": 0.01158,
+      "rate_ratio": 3.367
+    },
+    {
+      "keyword": "reasoning",
+      "total": 662,
+      "rate_2020": 0.00226,
+      "rate_2021": 0.00193,
+      "rate_2022": 0.00191,
+      "rate_2023": 0.00343,
+      "rate_2024": 0.00689,
+      "rate_2025": 0.01071,
+      "rate_2026": 0.02311,
+      "rate_early_2020_2022": 0.00203,
+      "rate_late_2024_2026": 0.01357,
+      "rate_delta": 0.01154,
+      "rate_ratio": 6.677
+    },
+    {
+      "keyword": "in-context learning",
+      "total": 430,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.00038,
+      "rate_2023": 0.0029,
+      "rate_2024": 0.0131,
+      "rate_2025": 0.01294,
+      "rate_2026": 0.00858,
+      "rate_early_2020_2022": 0.00013,
+      "rate_late_2024_2026": 0.01154,
+      "rate_delta": 0.01141,
+      "rate_ratio": 90.595
+    },
+    {
+      "keyword": "alignment",
+      "total": 393,
+      "rate_2020": 0.00045,
+      "rate_2021": 0.00154,
+      "rate_2022": 0.00267,
+      "rate_2023": 0.00132,
+      "rate_2024": 0.00702,
+      "rate_2025": 0.01319,
+      "rate_2026": 0.00858,
+      "rate_early_2020_2022": 0.00156,
+      "rate_late_2024_2026": 0.0096,
+      "rate_delta": 0.00804,
+      "rate_ratio": 6.168
+    },
+    {
+      "keyword": "evaluation",
+      "total": 386,
+      "rate_2020": 0.00271,
+      "rate_2021": 0.00231,
+      "rate_2022": 0.00076,
+      "rate_2023": 0.00211,
+      "rate_2024": 0.00702,
+      "rate_2025": 0.01062,
+      "rate_2026": 0.00949,
+      "rate_early_2020_2022": 0.00193,
+      "rate_late_2024_2026": 0.00905,
+      "rate_delta": 0.00712,
+      "rate_ratio": 4.688
+    },
+    {
+      "keyword": "diffusion",
+      "total": 355,
+      "rate_2020": 0.00045,
+      "rate_2021": 0.00154,
+      "rate_2022": 0.00229,
+      "rate_2023": 0.0029,
+      "rate_2024": 0.00648,
+      "rate_2025": 0.00977,
+      "rate_2026": 0.00863,
+      "rate_early_2020_2022": 0.00143,
+      "rate_late_2024_2026": 0.00829,
+      "rate_delta": 0.00686,
+      "rate_ratio": 5.804
+    },
+    {
+      "keyword": "retrieval-augmented generation",
+      "total": 300,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.00038,
+      "rate_2023": 0.00026,
+      "rate_2024": 0.00027,
+      "rate_2025": 0.00728,
+      "rate_2026": 0.01065,
+      "rate_early_2020_2022": 0.00013,
+      "rate_late_2024_2026": 0.00607,
+      "rate_delta": 0.00594,
+      "rate_ratio": 47.633
+    },
+    {
+      "keyword": "flow matching",
+      "total": 283,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.0,
+      "rate_2024": 0.00135,
+      "rate_2025": 0.00625,
+      "rate_2026": 0.01009,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.0059,
+      "rate_delta": 0.0059,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "mechanistic interpretability",
+      "total": 252,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.00079,
+      "rate_2024": 0.00324,
+      "rate_2025": 0.0072,
+      "rate_2026": 0.00712,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.00585,
+      "rate_delta": 0.00585,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "foundation models",
+      "total": 243,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.00132,
+      "rate_2024": 0.00392,
+      "rate_2025": 0.00745,
+      "rate_2026": 0.00616,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.00584,
+      "rate_delta": 0.00584,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "multimodal learning",
+      "total": 264,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.00229,
+      "rate_2023": 0.00237,
+      "rate_2024": 0.00527,
+      "rate_2025": 0.00557,
+      "rate_2026": 0.00732,
+      "rate_early_2020_2022": 0.00076,
+      "rate_late_2024_2026": 0.00605,
+      "rate_delta": 0.00529,
+      "rate_ratio": 7.918
+    },
+    {
+      "keyword": "rlhf",
+      "total": 194,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.0,
+      "rate_2024": 0.00392,
+      "rate_2025": 0.00711,
+      "rate_2026": 0.00414,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.00506,
+      "rate_delta": 0.00506,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "multimodal large language models",
+      "total": 241,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.0,
+      "rate_2024": 0.00095,
+      "rate_2025": 0.00514,
+      "rate_2026": 0.00878,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.00496,
+      "rate_delta": 0.00496,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "chain-of-thought",
+      "total": 221,
+      "rate_2020": 0.0,
+      "rate_2021": 0.0,
+      "rate_2022": 0.0,
+      "rate_2023": 0.00105,
+      "rate_2024": 0.00311,
+      "rate_2025": 0.00334,
+      "rate_2026": 0.00782,
+      "rate_early_2020_2022": 0.0,
+      "rate_late_2024_2026": 0.00476,
+      "rate_delta": 0.00476,
+      "rate_ratio": ""
+    },
+    {
+      "keyword": "time series forecasting",
+      "total": 242,
+      "rate_2020": 0.00045,
+      "rate_2021": 0.00039,
+      "rate_2022": 0.00191,
+      "rate_2023": 0.00211,
+      "rate_2024": 0.00459,
+      "rate_2025": 0.0054,
+      "rate_2026": 0.00656,
+      "rate_early_2020_2022": 0.00092,
+      "rate_late_2024_2026": 0.00552,
+      "rate_delta": 0.0046,
+      "rate_ratio": 6.023
+    },
+    {
+      "keyword": "ai safety",
+      "total": 244,
+      "rate_2020": 0.00045,
+      "rate_2021": 0.00077,
+      "rate_2022": 0.00115,
+      "rate_2023": 0.00079,
+      "rate_2024": 0.00243,
+      "rate_2025": 0.00677,
+      "rate_2026": 0.00696,
+      "rate_early_2020_2022": 0.00079,
+      "rate_late_2024_2026": 0.00539,
+      "rate_delta": 0.0046,
+      "rate_ratio": 6.823
+    },
+    {
+      "keyword": "video generation",
+      "total": 270,
+      "rate_2020": 0.00136,
+      "rate_2021": 0.00154,
+      "rate_2022": 0.00076,
+      "rate_2023": 0.00105,
+      "rate_2024": 0.00297,
+      "rate_2025": 0.00557,
+      "rate_2026": 0.00858,
+      "rate_early_2020_2022": 0.00122,
+      "rate_late_2024_2026": 0.00571,
+      "rate_delta": 0.00449,
+      "rate_ratio": 4.675
+    },
+    {
+      "keyword": "multimodal",
+      "total": 226,
+      "rate_2020": 0.00045,
+      "rate_2021": 0.00077,
+      "rate_2022": 0.00076,
+      "rate_2023": 0.00237,
+      "rate_2024": 0.00324,
+      "rate_2025": 0.00651,
+      "rate_2026": 0.00565,
+      "rate_early_2020_2022": 0.00066,
+      "rate_late_2024_2026": 0.00514,
+      "rate_delta": 0.00447,
+      "rate_ratio": 7.753
+    }
+  ],
+  "falling_keywords": [
+    {
+      "keyword": "exploration",
+      "total": 195,
+      "rate_2020": 0.0113,
+      "rate_2021": 0.01002,
+      "rate_2022": 0.00688,
+      "rate_2023": 0.00554,
+      "rate_2024": 0.00351,
+      "rate_2025": 0.00266,
+      "rate_2026": 0.00242,
+      "rate_early_2020_2022": 0.0094,
+      "rate_late_2024_2026": 0.00286,
+      "rate_delta": -0.00654,
+      "rate_ratio": 0.305
+    },
+    {
+      "keyword": "adversarial training",
+      "total": 232,
+      "rate_2020": 0.01085,
+      "rate_2021": 0.01118,
+      "rate_2022": 0.01108,
+      "rate_2023": 0.00607,
+      "rate_2024": 0.00689,
+      "rate_2025": 0.003,
+      "rate_2026": 0.00207,
+      "rate_early_2020_2022": 0.01104,
+      "rate_late_2024_2026": 0.00399,
+      "rate_delta": -0.00705,
+      "rate_ratio": 0.361
+    },
+    {
+      "keyword": "few-shot learning",
+      "total": 260,
+      "rate_2020": 0.00994,
+      "rate_2021": 0.01426,
+      "rate_2022": 0.01108,
+      "rate_2023": 0.00686,
+      "rate_2024": 0.00594,
+      "rate_2025": 0.00334,
+      "rate_2026": 0.00318,
+      "rate_early_2020_2022": 0.01176,
+      "rate_late_2024_2026": 0.00415,
+      "rate_delta": -0.00761,
+      "rate_ratio": 0.353
+    },
+    {
+      "keyword": "adversarial robustness",
+      "total": 353,
+      "rate_2020": 0.01446,
+      "rate_2021": 0.01503,
+      "rate_2022": 0.01223,
+      "rate_2023": 0.00923,
+      "rate_2024": 0.00878,
+      "rate_2025": 0.00531,
+      "rate_2026": 0.00444,
+      "rate_early_2020_2022": 0.01391,
+      "rate_late_2024_2026": 0.00618,
+      "rate_delta": -0.00773,
+      "rate_ratio": 0.444
+    },
+    {
+      "keyword": "neural architecture search",
+      "total": 177,
+      "rate_2020": 0.0131,
+      "rate_2021": 0.01311,
+      "rate_2022": 0.00573,
+      "rate_2023": 0.00527,
+      "rate_2024": 0.00486,
+      "rate_2025": 0.00171,
+      "rate_2026": 0.00116,
+      "rate_early_2020_2022": 0.01065,
+      "rate_late_2024_2026": 0.00258,
+      "rate_delta": -0.00807,
+      "rate_ratio": 0.242
+    },
+    {
+      "keyword": "natural language processing",
+      "total": 355,
+      "rate_2020": 0.01808,
+      "rate_2021": 0.01581,
+      "rate_2022": 0.01108,
+      "rate_2023": 0.01002,
+      "rate_2024": 0.01202,
+      "rate_2025": 0.00488,
+      "rate_2026": 0.00308,
+      "rate_early_2020_2022": 0.01499,
+      "rate_late_2024_2026": 0.00666,
+      "rate_delta": -0.00833,
+      "rate_ratio": 0.444
+    },
+    {
+      "keyword": "regularization",
+      "total": 193,
+      "rate_2020": 0.01446,
+      "rate_2021": 0.01234,
+      "rate_2022": 0.00611,
+      "rate_2023": 0.00554,
+      "rate_2024": 0.00351,
+      "rate_2025": 0.0024,
+      "rate_2026": 0.00192,
+      "rate_early_2020_2022": 0.01097,
+      "rate_late_2024_2026": 0.00261,
+      "rate_delta": -0.00836,
+      "rate_ratio": 0.238
+    },
+    {
+      "keyword": "variational inference",
+      "total": 227,
+      "rate_2020": 0.01446,
+      "rate_2021": 0.01234,
+      "rate_2022": 0.00917,
+      "rate_2023": 0.00501,
+      "rate_2024": 0.00459,
+      "rate_2025": 0.00394,
+      "rate_2026": 0.00202,
+      "rate_early_2020_2022": 0.01199,
+      "rate_late_2024_2026": 0.00352,
+      "rate_delta": -0.00847,
+      "rate_ratio": 0.293
+    },
+    {
+      "keyword": "generative adversarial networks",
+      "total": 107,
+      "rate_2020": 0.0122,
+      "rate_2021": 0.01118,
+      "rate_2022": 0.00611,
+      "rate_2023": 0.00185,
+      "rate_2024": 0.00189,
+      "rate_2025": 0.00069,
+      "rate_2026": 0.0003,
+      "rate_early_2020_2022": 0.00983,
+      "rate_late_2024_2026": 0.00096,
+      "rate_delta": -0.00887,
+      "rate_ratio": 0.098
+    },
+    {
+      "keyword": "transfer learning",
+      "total": 466,
+      "rate_2020": 0.02033,
+      "rate_2021": 0.01696,
+      "rate_2022": 0.01528,
+      "rate_2023": 0.01424,
+      "rate_2024": 0.01297,
+      "rate_2025": 0.00788,
+      "rate_2026": 0.00479,
+      "rate_early_2020_2022": 0.01753,
+      "rate_late_2024_2026": 0.00855,
+      "rate_delta": -0.00898,
+      "rate_ratio": 0.488
+    },
+    {
+      "keyword": "gan",
+      "total": 100,
+      "rate_2020": 0.01627,
+      "rate_2021": 0.01002,
+      "rate_2022": 0.00459,
+      "rate_2023": 0.00211,
+      "rate_2024": 0.00081,
+      "rate_2025": 0.00069,
+      "rate_2026": 0.0002,
+      "rate_early_2020_2022": 0.01029,
+      "rate_late_2024_2026": 0.00057,
+      "rate_delta": -0.00973,
+      "rate_ratio": 0.055
+    },
+    {
+      "keyword": "adversarial examples",
+      "total": 136,
+      "rate_2020": 0.01762,
+      "rate_2021": 0.00964,
+      "rate_2022": 0.0065,
+      "rate_2023": 0.00264,
+      "rate_2024": 0.00257,
+      "rate_2025": 0.00146,
+      "rate_2026": 0.00045,
+      "rate_early_2020_2022": 0.01125,
+      "rate_late_2024_2026": 0.00149,
+      "rate_delta": -0.00976,
+      "rate_ratio": 0.133
+    },
+    {
+      "keyword": "convolutional neural network",
+      "total": 244,
+      "rate_2020": 0.01898,
+      "rate_2021": 0.01079,
+      "rate_2022": 0.0107,
+      "rate_2023": 0.01002,
+      "rate_2024": 0.00581,
+      "rate_2025": 0.00283,
+      "rate_2026": 0.00162,
+      "rate_early_2020_2022": 0.01349,
+      "rate_late_2024_2026": 0.00342,
+      "rate_delta": -0.01007,
+      "rate_ratio": 0.253
+    },
+    {
+      "keyword": "robustness",
+      "total": 658,
+      "rate_2020": 0.01762,
+      "rate_2021": 0.02737,
+      "rate_2022": 0.02102,
+      "rate_2023": 0.01846,
+      "rate_2024": 0.01459,
+      "rate_2025": 0.01148,
+      "rate_2026": 0.00913,
+      "rate_early_2020_2022": 0.022,
+      "rate_late_2024_2026": 0.01173,
+      "rate_delta": -0.01027,
+      "rate_ratio": 0.533
+    },
+    {
+      "keyword": "deep reinforcement learning",
+      "total": 333,
+      "rate_2020": 0.01898,
+      "rate_2021": 0.01735,
+      "rate_2022": 0.01223,
+      "rate_2023": 0.00949,
+      "rate_2024": 0.00972,
+      "rate_2025": 0.00428,
+      "rate_2026": 0.00283,
+      "rate_early_2020_2022": 0.01618,
+      "rate_late_2024_2026": 0.00561,
+      "rate_delta": -0.01057,
+      "rate_ratio": 0.347
+    },
+    {
+      "keyword": "unsupervised learning",
+      "total": 371,
+      "rate_2020": 0.01988,
+      "rate_2021": 0.02159,
+      "rate_2022": 0.00955,
+      "rate_2023": 0.00949,
+      "rate_2024": 0.00891,
+      "rate_2025": 0.00548,
+      "rate_2026": 0.00404,
+      "rate_early_2020_2022": 0.01701,
+      "rate_late_2024_2026": 0.00614,
+      "rate_delta": -0.01086,
+      "rate_ratio": 0.361
+    },
+    {
+      "keyword": "graph neural network",
+      "total": 1438,
+      "rate_2020": 0.03479,
+      "rate_2021": 0.04241,
+      "rate_2022": 0.04356,
+      "rate_2023": 0.04035,
+      "rate_2024": 0.04079,
+      "rate_2025": 0.02836,
+      "rate_2026": 0.01771,
+      "rate_early_2020_2022": 0.04025,
+      "rate_late_2024_2026": 0.02895,
+      "rate_delta": -0.0113,
+      "rate_ratio": 0.719
+    },
+    {
+      "keyword": "meta-learning",
+      "total": 305,
+      "rate_2020": 0.02169,
+      "rate_2021": 0.02313,
+      "rate_2022": 0.01299,
+      "rate_2023": 0.00923,
+      "rate_2024": 0.00594,
+      "rate_2025": 0.00266,
+      "rate_2026": 0.00267,
+      "rate_early_2020_2022": 0.01927,
+      "rate_late_2024_2026": 0.00376,
+      "rate_delta": -0.01551,
+      "rate_ratio": 0.195
+    },
+    {
+      "keyword": "representation learning",
+      "total": 1291,
+      "rate_2020": 0.04067,
+      "rate_2021": 0.04626,
+      "rate_2022": 0.03439,
+      "rate_2023": 0.03639,
+      "rate_2024": 0.03296,
+      "rate_2025": 0.02031,
+      "rate_2026": 0.01877,
+      "rate_early_2020_2022": 0.04044,
+      "rate_late_2024_2026": 0.02401,
+      "rate_delta": -0.01643,
+      "rate_ratio": 0.594
+    },
+    {
+      "keyword": "reinforcement learning",
+      "total": 3142,
+      "rate_2020": 0.10167,
+      "rate_2021": 0.0798,
+      "rate_2022": 0.07795,
+      "rate_2023": 0.05353,
+      "rate_2024": 0.05605,
+      "rate_2025": 0.04344,
+      "rate_2026": 0.0697,
+      "rate_early_2020_2022": 0.08647,
+      "rate_late_2024_2026": 0.0564,
+      "rate_delta": -0.03008,
+      "rate_ratio": 0.652
+    }
+  ],
+  "n_distinct_keywords_total": 51853,
+  "notes": [
+    "关键词已做小写化、空白规整、常见同义归并（如 llm->large language model）。",
+    "已剔除过泛停用词（deep learning / machine learning 等）。",
+    "出现率 = 当年含该关键词的论文数 / 当年论文总数，规避各年论文总量差异。",
+    "覆盖率不足 100% 的年份（2020-2023）缺失关键词未做填充。"
+  ]
+}
