@@ -1,0 +1,97 @@
+# ===== 凭据与隐私（最重要）=====
+# 爬取过程导出的 cookie，含 clearanceToken / 会话凭据
+or_cookies.json
+*.cookies.json
+.env
+.env.*
+
+# Playwright 浏览器 Profile（含登录态与 cookie）
+.pw_profile/
+.pw_profile_h/
+.pw_profile_dbg/
+
+# ===== 大体积原始数据（不进 Git，请用外部下载）=====
+# 原始归档与解压结果
+data/raw/
+data/refresh_2026/
+data/embeddings/
+
+# SPECTER2 模型缓存
+models/
+*.bin
+*.pt
+*.ckpt
+*.safetensors
+
+# 向量缓存
+*.npy
+*.npz
+
+# ===== 数据与产物规则 =====
+# 说明：results/ 下的论文表包含完整摘要（占体积约 80%），而摘要正是
+# SPECTER2 + BERTopic 聚类的输入，不能截断。因此发布时对大数据只做
+# 无损 gzip 压缩（*.csv.gz），复现前先跑 scripts/00_unpack_data.py 解压。
+#
+# 用 /* 而非目录尾斜杠，是 Git 的硬性要求：被目录级模式排除的目录，
+# 其内部文件无法再用 ! 反包含。改动此处务必重新跑 `git add -An .` 复核。
+results/yearly_unified/*
+!results/yearly_unified/dump_20*_papers.csv.gz
+!results/yearly_unified/dump_20*_reviews.csv.gz
+!results/yearly_unified/dump_ingest_report.json
+!results/yearly_unified/year_summary_dump_2020_2026.csv
+
+# 解压后产生的中间/派生物（可由脚本重新生成，不随包发布）
+results/yearly_unified/papers_unified_dump_2020_2026.csv
+results/yearly_unified/papers_unified_aligned_2020_2026.csv
+results/yearly_unified/reviews_unified_dump_2020_2026.csv
+results/yearly_unified/reviews_unified_aligned_2020_2026.csv
+results/yearly_unified/unified_quality_report.json
+results/yearly_unified/data_quality_report.json
+
+results/topic_model_2020_2026/papers_rating_normalized.csv
+
+# 脚本 17 生成的报告（成品统一放 deliverables/，此处为重复产物）
+results/report_2020_2026/
+
+# 早期探索目录
+results/submission_audit/
+results/yearly_full/
+results/*/run.log
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# ===== 编辑器与系统 =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 演示构建产物 =====
+_build/
+.slidep/
+.cache/
+*.log
+
+# ===== 临时文件 =====
+~$*.docx
+~$*.pptx
+*.tmp
+*.bak
+*_backup*
+*_stale*
