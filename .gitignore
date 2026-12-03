@@ -50,6 +50,11 @@ results/yearly_unified/data_quality_report.json
 
 results/topic_model_2020_2026/papers_rating_normalized.csv
 
+# 最大的单文件（27 MB）在部分网络环境下单次上传不稳定，改为分片发布：
+# 随包提供 papers_with_topics_2020_2026.csv.gz.partNN（每个约 5 MB），
+# scripts/00_unpack_data.py 会自动按序号拼接还原成完整 .gz。
+results/topic_model_2020_2026/papers_with_topics_2020_2026.csv.gz
+
 # 脚本 17 生成的报告（成品统一放 deliverables/，此处为重复产物）
 results/report_2020_2026/
 
@@ -95,3 +100,13 @@ _build/
 *.bak
 *_backup*
 *_stale*
+
+# ===== 上传/本地运维临时文件（绝不入库）=====
+.toktmp
+_cred*.txt
+_blob_cache.json
+_blob_payload.json
+_blob_resp.json
+_push_*.py
+_push_*.sh
+_verify_*.py

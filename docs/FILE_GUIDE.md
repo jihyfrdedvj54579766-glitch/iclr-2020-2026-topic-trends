@@ -128,7 +128,7 @@ results/
 
 | 文件 | 说明 |
 |---|---|
-| `papers_with_topics_2020_2026.csv.gz` | 逐篇结果，含 `topic` 列与**完整摘要**（27 MB 压缩 / 84 MB 解压）。 |
+| `papers_with_topics_2020_2026.csv.gz` | 逐篇结果，含 `topic` 列与**完整摘要**（27 MB 压缩 / 84 MB 解压）。**进 Git 的是 6 个 `.partNN` 分片**（每个约 5 MB），`00_unpack_data.py` 自动还原，无需手动合并。 |
 | `topic_statistics_2020_2026.csv` | 主题总览：论文数、均分、接收率。 |
 | `topic_statistics_aligned.csv` | 同上，均分换为跨年对齐分。 |
 | `topic_statistics_normalized.csv` | 同上，附加年内 z-score。 |

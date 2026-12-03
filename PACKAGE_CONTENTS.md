@@ -80,6 +80,21 @@ github_repro_pkg/
 
 解压后与主项目数据**逐字节相同**。
 
+### 关于最大单文件的分片
+
+`papers_with_topics_2020_2026.csv.gz`（27 MB，含完整摘要，解压后 84 MB）在部分网络环境下
+**单次上传不稳定**，因此随包发布为 6 个分片：
+
+```
+results/topic_model_2020_2026/papers_with_topics_2020_2026.csv.gz.part00
+                                                            ... .part05
+```
+
+每个约 5 MB。`python scripts/00_unpack_data.py` 会**自动按序号拼接还原**成完整 `.gz`，
+再解压成 `.csv`，对使用者完全透明——你无需手动 `cat` 合并。
+
+> 分片合并后与原文件**逐字节一致**，解压内容也一致（已用 `cmp` + `gzip -dc | cmp` 双重校验）。
+
 ---
 
 ## 四、复现要跑哪些命令

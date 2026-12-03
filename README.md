@@ -186,7 +186,8 @@ export HF_ENDPOINT=https://hf-mirror.com
 ### 完整复现
 
 本仓库已附带**逐年论文/评审表**（`results/yearly_unified/dump_20XX_*.csv.gz`）与**聚类结果**
-（`results/topic_model_2020_2026/papers_with_topics_2020_2026.csv.gz`），因此**无需重新爬取、无需 GPU**，
+（`results/topic_model_2020_2026/papers_with_topics_2020_2026.csv.gz`，因体积较大以 6 个 `.partNN`
+分片发布，`00_unpack_data.py` 会自动还原），因此**无需重新爬取、无需 GPU**，
 即可完整复现全部统计与图表：
 
 ```bash

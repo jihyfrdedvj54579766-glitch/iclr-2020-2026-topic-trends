@@ -12,15 +12,22 @@
 因此发布时只做无损压缩（gzip），而不是裁剪内容。
 本脚本负责把压缩包还原成脚本期望的原始文件名。
 
+分片说明
+--------
+最大的单文件 `papers_with_topics_2020_2026.csv.gz`（27 MB）在部分网络环境下
+单次上传不稳定，因此发布时被切成若干 `*.csv.gz.partNN` 分片（每个约 5 MB）。
+本脚本会自动把这些分片按序号拼接还原成完整 `.gz`，再做解压，对使用者透明。
+
 用法
 ----
-    python scripts/00_unpack_data.py            # 解压所有缺失的 .gz
+    python scripts/00_unpack_data.py            # 合并分片 + 解压所有缺失的 .gz
     python scripts/00_unpack_data.py --force    # 已存在也覆盖解压
 
-幂等：已解压的文件默认跳过，可反复执行。
+幂等：已还原/已解压的文件默认跳过，可反复执行。
 """
 import argparse
 import gzip
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -32,11 +39,44 @@ except Exception:
 
 BASE = Path(__file__).resolve().parents[1]
 
+PART_RE = re.compile(r"^(?P<base>.+)\.part(?P<idx>\d+)$")
+
+
+def merge_parts(force=False):
+    """把 xxx.gz.partNN 分片按序号合并还原成 xxx.gz。"""
+    groups = {}
+    for p in BASE.rglob("*.part*"):
+        if not p.is_file():
+            continue
+        m = PART_RE.match(p.name)
+        if not m:
+            continue
+        groups.setdefault(p.parent / m.group("base"), []).append((int(m.group("idx")), p))
+
+    merged = skipped = 0
+    for target, parts in sorted(groups.items()):
+        if target.exists() and not force:
+            skipped += 1
+            continue
+        parts.sort(key=lambda t: t[0])
+        with open(target, "wb") as out:
+            for _, part in parts:
+                with open(part, "rb") as f:
+                    shutil.copyfileobj(f, out)
+        merged += 1
+        print(f"  合并 {len(parts)} 个分片 -> {target.relative_to(BASE)}")
+    return merged, skipped
+
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--force", action="store_true", help="覆盖已存在的解压文件")
+    ap.add_argument("--force", action="store_true", help="覆盖已存在的解压/合并文件")
     args = ap.parse_args()
+
+    # 第一步：还原分片
+    merged, mskip = merge_parts(force=args.force)
+    if merged or mskip:
+        print(f"分片合并：还原 {merged} 组，跳过 {mskip} 组（已存在）。")
 
     targets = sorted(BASE.rglob("*.gz"))
     if not targets:
